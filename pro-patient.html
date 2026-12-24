@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سارة محمد | Safe Mind</title>
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="css/theme.css">
+</head>
+<body class="dash-body">
+<div class="dash">
+  <div class="dash-side">
+    <aside class="offcanvas-lg offcanvas-start dash-sidebar" tabindex="-1" id="dashNav" aria-labelledby="dashNavLabel">
+      <div class="offcanvas-header"><a class="sm-logo " href="pro-dashboard.html" aria-label="Safe Mind، الصفحة الرئيسية"><img src="assets/logo.svg" alt="" width="40" height="40"><span>Safe Mind<small>SUPPORT • HEAL • THRIVE</small></span></a><button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#dashNav" aria-label="إغلاق"></button></div>
+      <div class="offcanvas-body d-flex flex-column">
+        <div class="d-none d-lg-block px-2 pb-4"><a class="sm-logo " href="pro-dashboard.html" aria-label="Safe Mind، الصفحة الرئيسية"><img src="assets/logo.svg" alt="" width="40" height="40"><span>Safe Mind<small>SUPPORT • HEAL • THRIVE</small></span></a></div>
+        
+        <h2 class="visually-hidden" id="dashNavLabel">لوحة المختص</h2>
+        <nav class="nav nav-pills flex-column gap-1 dash-nav" aria-label="لوحة المختص">
+          <a class="nav-link" href="pro-dashboard.html"><i class="bi bi-house" aria-hidden="true"></i> الرئيسية</a>
+          <a class="nav-link" href="pro-appointments.html"><i class="bi bi-calendar-check" aria-hidden="true"></i> المواعيد</a>
+          <a class="nav-link active" aria-current="page" href="pro-patients.html"><i class="bi bi-people" aria-hidden="true"></i> المرضى</a>
+          <a class="nav-link" href="pro-chats.html"><i class="bi bi-chat-dots" aria-hidden="true"></i> المحادثات</a>
+          <a class="nav-link" href="pro-reports.html"><i class="bi bi-bar-chart-line" aria-hidden="true"></i> التقارير</a>
+          <a class="nav-link" href="pro-settings.html"><i class="bi bi-gear" aria-hidden="true"></i> الإعدادات</a>
+        </nav>
+        <div class="mt-auto pt-4 border-top"><a class="nav-link dash-out" href="index.html"><i class="bi bi-box-arrow-right" aria-hidden="true"></i> تسجيل خروج</a></div>
+      </div>
+    </aside>
+  </div>
+  <div class="dash-main">
+    <header class="dash-top">
+      <button class="btn btn-icon btn-light d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#dashNav" aria-controls="dashNav" aria-label="القائمة"><i class="bi bi-list" aria-hidden="true"></i></button>
+      <form class="dash-search d-none d-md-block" role="search"><div class="input-group"><span class="input-group-text bg-white border-end-0"><i class="bi bi-search text-primary" aria-hidden="true"></i></span><input class="form-control border-start-0" type="search" placeholder="ابحث عن مريض..." aria-label="بحث"></div></form>
+      <div class="ms-auto d-flex align-items-center gap-2">
+        <a class="btn btn-icon btn-light position-relative" href="pro-chats.html" aria-label="الرسائل"><i class="bi bi-envelope" aria-hidden="true"></i><span class="position-absolute top-0 start-0 translate-middle badge rounded-pill bg-danger">2</span></a>
+        <div class="dropdown">
+          <button class="btn btn-icon btn-light position-relative" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="الإشعارات"><i class="bi bi-bell" aria-hidden="true"></i><span class="position-absolute top-0 start-0 translate-middle p-1 bg-danger rounded-circle"><span class="visually-hidden">إشعارات جديدة</span></span></button>
+          <div class="dropdown-menu dropdown-menu-end shadow border-0 p-2 dash-notif">
+            <h3 class="dropdown-header fw-bold">الإشعارات</h3>
+            <a class="dropdown-item d-flex gap-2 rounded-3 py-2" href="#"><span class="icon-tile icon-sm"><i class="bi bi-calendar-plus" aria-hidden="true"></i></span><span class="text-wrap"><span class="d-block small fw-semibold">طلب موعد جديد من ليان محمود</span><small class="text-body-secondary">منذ 15 دقيقة</small></span></a><a class="dropdown-item d-flex gap-2 rounded-3 py-2" href="#"><span class="icon-tile icon-sm"><i class="bi bi-chat-dots" aria-hidden="true"></i></span><span class="text-wrap"><span class="d-block small fw-semibold">رسالة جديدة من أحمد خالد</span><small class="text-body-secondary">منذ ساعة</small></span></a><a class="dropdown-item d-flex gap-2 rounded-3 py-2" href="#"><span class="icon-tile icon-sm"><i class="bi bi-clock" aria-hidden="true"></i></span><span class="text-wrap"><span class="d-block small fw-semibold">جلستك القادمة الساعة 10:00 ص</span><small class="text-body-secondary">منذ ساعتين</small></span></a>
+          </div>
+        </div>
+        <div class="dropdown">
+          <button class="btn d-flex align-items-center gap-2 p-1 pe-2 rounded-pill border-0" type="button" data-bs-toggle="dropdown" aria-expanded="false"><img class="rounded-circle object-fit-cover" src="img/d-sara.webp" alt="" width="40" height="40"><span class="d-none d-sm-block text-start lh-sm"><b class="d-block small">د. سارة أحمد</b><small class="text-body-secondary">أخصائية نفسية إكلينيكية</small></span><i class="bi bi-chevron-down small" aria-hidden="true"></i></button>
+          <ul class="dropdown-menu dropdown-menu-end shadow border-0">
+            <li><a class="dropdown-item" href="pro-settings.html"><i class="bi bi-person" aria-hidden="true"></i> الملف الشخصي</a></li>
+            <li><a class="dropdown-item" href="pro-settings.html"><i class="bi bi-gear" aria-hidden="true"></i> الإعدادات</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item text-danger" href="index.html"><i class="bi bi-box-arrow-right" aria-hidden="true"></i> تسجيل خروج</a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+    <main class="dash-content" id="main">
+
+      <a class="d-inline-flex align-items-center gap-1 mb-3" href="pro-patients.html"><i class="bi bi-chevron-right" aria-hidden="true"></i> العودة إلى المرضى</a>
+      <section class="card sm-card mb-4"><div class="card-body p-4 d-flex flex-wrap align-items-center gap-3"><span class="sm-avatar sm-avatar-lg">س</span><div class="flex-grow-1"><h1 class="h3 fw-bold mb-1">سارة محمد</h1><p class="text-body-secondary mb-1">27 سنة • أنثى • قلق • <bdi dir="ltr">+970 59 000 0201</bdi></p><span class="badge rounded-pill text-bg-success-soft">نشط</span></div><div class="d-flex gap-2"><a class="btn btn-outline-primary" href="pro-chats.html"><i class="bi bi-chat-dots" aria-hidden="true"></i> مراسلة</a><button class="btn btn-primary" type="button" data-bs-toggle="modal" data-bs-target="#apptModal"><i class="bi bi-calendar-plus" aria-hidden="true"></i> حجز موعد</button></div></div></section>
+      <div class="row g-4 mb-4">
+        <div class="col-xl-8"><section class="card sm-card h-100"><div class="card-body p-4"><div class="d-flex align-items-center justify-content-between gap-2 mb-3"><h2 class="h5 fw-bold mb-0 d-flex align-items-center gap-2"><span class="icon-tile icon-sm"><i class="bi bi-graph-up" aria-hidden="true"></i></span>مخطط التقدم</h2></div><svg class="sm-chart" viewBox="0 0 560 220" role="img" aria-label="نسبة التحسن شهريًا: يوليو: 30، أغسطس: 38، سبتمبر: 45، أكتوبر: 56، نوفمبر: 64، ديسمبر: 75%">
+<line class="grid" x1="30" x2="504" y1="186" y2="186"/><text class="yl" x="552" y="190" text-anchor="end">0%</text><line class="grid" x1="30" x2="504" y1="143.5" y2="143.5"/><text class="yl" x="552" y="147.5" text-anchor="end">25%</text><line class="grid" x1="30" x2="504" y1="101" y2="101"/><text class="yl" x="552" y="105" text-anchor="end">50%</text><line class="grid" x1="30" x2="504" y1="58.5" y2="58.5"/><text class="yl" x="552" y="62.5" text-anchor="end">75%</text><line class="grid" x1="30" x2="504" y1="16" y2="16"/><text class="yl" x="552" y="20" text-anchor="end">100%</text>
+<path class="area" d="M496,186 L496,135 L402.8,121.4 L309.6,109.50000000000001 L216.39999999999998,90.8 L123.19999999999999,77.19999999999999 L30,58.5 L30,186Z"/>
+<polyline class="line" points="496,135 402.8,121.4 309.6,109.50000000000001 216.39999999999998,90.8 123.19999999999999,77.19999999999999 30,58.5"/>
+<circle cx="496" cy="135" r="5"><title>يوليو</title></circle><text class="xl" x="496" y="210" text-anchor="middle">يوليو</text><circle cx="402.8" cy="121.4" r="5"><title>أغسطس</title></circle><text class="xl" x="402.8" y="210" text-anchor="middle">أغسطس</text><circle cx="309.6" cy="109.50000000000001" r="5"><title>سبتمبر</title></circle><text class="xl" x="309.6" y="210" text-anchor="middle">سبتمبر</text><circle cx="216.39999999999998" cy="90.8" r="5"><title>أكتوبر</title></circle><text class="xl" x="216.39999999999998" y="210" text-anchor="middle">أكتوبر</text><circle cx="123.19999999999999" cy="77.19999999999999" r="5"><title>نوفمبر</title></circle><text class="xl" x="123.19999999999999" y="210" text-anchor="middle">نوفمبر</text><circle cx="30" cy="58.5" r="5"><title>ديسمبر</title></circle><text class="xl" x="30" y="210" text-anchor="middle">ديسمبر</text>
+</svg></div></section></div>
+        <div class="col-xl-4"><section class="card sm-card h-100"><div class="card-body p-4"><div class="d-flex align-items-center justify-content-between gap-2 mb-3"><h2 class="h5 fw-bold mb-0 d-flex align-items-center gap-2"><span class="icon-tile icon-sm"><i class="bi bi-heart-pulse" aria-hidden="true"></i></span>ملخص الحالة</h2></div><div class="text-center"><div class="sm-ring" style="--p:75" role="img" aria-label="75 بالمئة، التحسن"><b>75%</b><small>التحسن</small></div><p class="mt-3 mb-0">تعاني من القلق الزائد</p></div></div></section></div>
+      </div>
+      <div class="row g-4">
+        <div class="col-xl-6"><section class="card sm-card "><div class="card-body p-4"><div class="d-flex align-items-center justify-content-between gap-2 mb-3"><h2 class="h5 fw-bold mb-0 d-flex align-items-center gap-2"><span class="icon-tile icon-sm"><i class="bi bi-clipboard" aria-hidden="true"></i></span>ملاحظات الجلسات</h2></div><form class="needs-validation mb-4" novalidate data-done="تم حفظ الملاحظة." data-note><label class="form-label fw-semibold" for="pn">ملاحظة جديدة</label><textarea class="form-control mb-2" id="pn" rows="3" required placeholder="اكتب ملاحظاتك عن الجلسة..."></textarea><div class="invalid-feedback mb-2">اكتب الملاحظة أولًا.</div><button class="btn btn-primary" type="submit">حفظ الملاحظة</button></form>
+          <ul class="list-unstyled d-grid gap-3 mb-3" data-notes><li class="border-start border-3 border-primary ps-3"><time class="small text-body-secondary d-block">الأربعاء، 16 ديسمبر 2026</time>الجلسة ركزت على تحديد الأفكار التلقائية وتطبيق تمرين التنفس بين الجلسات.</li></ul>
+          <small class="text-body-secondary"><i class="bi bi-lock" aria-hidden="true"></i> الملاحظات خاصة بك ولا تظهر للمريض.</small></div></section></div>
+        <div class="col-xl-6 d-grid gap-3 align-content-start"><h2 class="h5 fw-bold mb-0">الجلسات</h2><article class="card sm-card"><div class="card-body d-flex flex-wrap align-items-center gap-3"><span class="sm-avatar sm-avatar-lg">س</span><div class="flex-grow-1"><h3 class="h6 fw-bold mb-0">سارة محمد</h3><small class="text-body-secondary">جلسة متابعة</small></div><ul class="list-unstyled small mb-0 d-grid gap-1"><li><i class="bi bi-calendar-check text-primary" aria-hidden="true"></i> السبت، 26 ديسمبر</li><li><i class="bi bi-clock text-primary" aria-hidden="true"></i> 10:00 ص</li></ul><span class="badge rounded-pill text-bg-success-soft">مؤكد</span><div class="d-flex gap-1"><button type="button" class="btn btn-sm btn-outline-primary" data-soon="إنهاء الجلسة">إنهاء الجلسة</button><button type="button" class="btn btn-icon btn-light btn-sm text-danger" aria-label="إلغاء موعد سارة محمد" data-soon="إلغاء الموعد"><i class="bi bi-x-lg" aria-hidden="true"></i></button></div></div></article><article class="card sm-card"><div class="card-body d-flex flex-wrap align-items-center gap-3"><span class="sm-avatar sm-avatar-lg">س</span><div class="flex-grow-1"><h3 class="h6 fw-bold mb-0">سارة محمد</h3><small class="text-body-secondary">جلسة فردية</small></div><ul class="list-unstyled small mb-0 d-grid gap-1"><li><i class="bi bi-calendar-check text-primary" aria-hidden="true"></i> الأحد، 20 ديسمبر</li><li><i class="bi bi-clock text-primary" aria-hidden="true"></i> 11:00 ص</li></ul><span class="badge rounded-pill text-bg-primary-soft">مكتملة</span><div class="d-flex gap-1"><button type="button" class="btn btn-sm btn-outline-primary" data-soon="إنهاء الجلسة">إنهاء الجلسة</button><button type="button" class="btn btn-icon btn-light btn-sm text-danger" aria-label="إلغاء موعد سارة محمد" data-soon="إلغاء الموعد"><i class="bi bi-x-lg" aria-hidden="true"></i></button></div></div></article><article class="card sm-card"><div class="card-body d-flex flex-wrap align-items-center gap-3"><span class="sm-avatar sm-avatar-lg">س</span><div class="flex-grow-1"><h3 class="h6 fw-bold mb-0">سارة محمد</h3><small class="text-body-secondary">جلسة فردية</small></div><ul class="list-unstyled small mb-0 d-grid gap-1"><li><i class="bi bi-calendar-check text-primary" aria-hidden="true"></i> الخميس، 10 ديسمبر</li><li><i class="bi bi-clock text-primary" aria-hidden="true"></i> 11:00 ص</li></ul><span class="badge rounded-pill text-bg-primary-soft">مكتملة</span><div class="d-flex gap-1"><button type="button" class="btn btn-sm btn-outline-primary" data-soon="إنهاء الجلسة">إنهاء الجلسة</button><button type="button" class="btn btn-icon btn-light btn-sm text-danger" aria-label="إلغاء موعد سارة محمد" data-soon="إلغاء الموعد"><i class="bi bi-x-lg" aria-hidden="true"></i></button></div></div></article></div>
+      </div>
+      <p class="small text-body-secondary text-center mt-5 mb-0">نسخة تجريبية: كل الأسماء والأرقام أمثلة وهمية ولا يُحفظ شيء.</p>
+    </main>
+  </div>
+</div>
+<div class="toast-container position-fixed bottom-0 start-0 p-3"><div id="smToast" class="toast align-items-center text-bg-dark border-0" role="status" aria-live="polite" aria-atomic="true"><div class="d-flex"><div class="toast-body"></div><button type="button" class="btn-close btn-close-white m-auto me-2" data-bs-dismiss="toast" aria-label="إغلاق"></button></div></div></div>
+<div class="modal fade" id="apptModal" tabindex="-1" aria-labelledby="apptModalTitle" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><form class="modal-content rounded-4 border-0 needs-validation" novalidate data-done="تم حفظ الموعد.">
+  <div class="modal-header border-0"><h2 class="modal-title h5 fw-bold" id="apptModalTitle">موعد جديد</h2><button type="button" class="btn-close ms-0" data-bs-dismiss="modal" aria-label="إغلاق"></button></div>
+  <div class="modal-body pt-0">
+    <div class="mb-3"><label class="form-label fw-semibold" for="a-p">المريض</label><select class="form-select" id="a-p" required><option value="">اختر المريض</option><option>سارة محمد</option><option>أحمد خالد</option><option>مريم علي</option><option>محمد مصطفى</option><option>نور حسين</option><option>ليان محمود</option><option>عمر هشام</option><option>يوسف ناصر</option></select><div class="invalid-feedback">اختر المريض.</div></div>
+    <div class="row g-3 mb-3"><div class="col-sm-6"><label class="form-label fw-semibold" for="a-d">التاريخ</label><input class="form-control" type="date" id="a-d" required min="2026-12-23" value="2026-12-24"><div class="invalid-feedback">اختر تاريخًا.</div></div><div class="col-sm-6"><label class="form-label fw-semibold" for="a-t">الوقت</label><input class="form-control" type="time" id="a-t" required value="10:00"></div></div>
+    <div><label class="form-label fw-semibold" for="a-k">نوع الجلسة</label><select class="form-select" id="a-k"><option>جلسة فردية</option><option>جلسة متابعة</option><option>استشارة أولية</option></select></div></div>
+  <div class="modal-footer border-0"><button type="button" class="btn btn-light" data-bs-dismiss="modal">إلغاء</button><button class="btn btn-primary" type="submit"><i class="bi bi-calendar-plus" aria-hidden="true"></i> حفظ الموعد</button></div>
+</form></div></div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

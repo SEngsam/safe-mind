@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>المختصون | Safe Mind</title>
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="css/theme.css">
+</head>
+<body class="dash-body">
+<div class="dash">
+  <div class="dash-side">
+    <aside class="offcanvas-lg offcanvas-start dash-sidebar" tabindex="-1" id="dashNav" aria-labelledby="dashNavLabel">
+      <div class="offcanvas-header"><a class="sm-logo " href="dashboard.html" aria-label="Safe Mind، الصفحة الرئيسية"><img src="assets/logo.svg" alt="" width="40" height="40"><span>Safe Mind<small>SUPPORT • HEAL • THRIVE</small></span></a><button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#dashNav" aria-label="إغلاق"></button></div>
+      <div class="offcanvas-body d-flex flex-column">
+        <div class="d-none d-lg-block px-2 pb-4"><a class="sm-logo " href="dashboard.html" aria-label="Safe Mind، الصفحة الرئيسية"><img src="assets/logo.svg" alt="" width="40" height="40"><span>Safe Mind<small>SUPPORT • HEAL • THRIVE</small></span></a></div>
+        
+        <h2 class="visually-hidden" id="dashNavLabel">لوحة المستخدم</h2>
+        <nav class="nav nav-pills flex-column gap-1 dash-nav" aria-label="لوحة المستخدم">
+          <a class="nav-link" href="dashboard.html"><i class="bi bi-house" aria-hidden="true"></i> لوحة التحكم</a>
+          <a class="nav-link" href="mood.html"><i class="bi bi-heart-pulse" aria-hidden="true"></i> تتبع حالتي النفسية</a>
+          <a class="nav-link" href="chats.html"><i class="bi bi-chat-dots" aria-hidden="true"></i> المحادثات</a>
+          <a class="nav-link" href="exercises.html"><i class="bi bi-lightbulb" aria-hidden="true"></i> تمارين الدعم</a>
+          <a class="nav-link active" aria-current="page" href="dash-doctors.html"><i class="bi bi-person-badge" aria-hidden="true"></i> المختصون</a>
+          <a class="nav-link" href="appointments.html"><i class="bi bi-calendar-check" aria-hidden="true"></i> مواعيدي</a>
+          <a class="nav-link" href="trusted.html"><i class="bi bi-person-lines-fill" aria-hidden="true"></i> جهة الاتصال الموثوقة</a>
+          <a class="nav-link text-danger" href="emergency.html"><i class="bi bi-bell" aria-hidden="true"></i> زر الطوارئ</a>
+          <a class="nav-link" href="settings.html"><i class="bi bi-gear" aria-hidden="true"></i> الإعدادات</a>
+        </nav>
+        <div class="mt-auto pt-4 border-top"><a class="nav-link dash-out" href="index.html"><i class="bi bi-box-arrow-right" aria-hidden="true"></i> تسجيل خروج</a></div>
+      </div>
+    </aside>
+  </div>
+  <div class="dash-main">
+    <header class="dash-top">
+      <button class="btn btn-icon btn-light d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#dashNav" aria-controls="dashNav" aria-label="القائمة"><i class="bi bi-list" aria-hidden="true"></i></button>
+      <form class="dash-search d-none d-md-block" role="search"><div class="input-group"><span class="input-group-text bg-white border-end-0"><i class="bi bi-search text-primary" aria-hidden="true"></i></span><input class="form-control border-start-0" type="search" placeholder="ابحث عن مختص أو تمرين..." aria-label="بحث"></div></form>
+      <div class="ms-auto d-flex align-items-center gap-2">
+        <a class="btn btn-icon btn-light position-relative" href="chats.html" aria-label="الرسائل"><i class="bi bi-envelope" aria-hidden="true"></i><span class="position-absolute top-0 start-0 translate-middle badge rounded-pill bg-danger">2</span></a>
+        <div class="dropdown">
+          <button class="btn btn-icon btn-light position-relative" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="الإشعارات"><i class="bi bi-bell" aria-hidden="true"></i><span class="position-absolute top-0 start-0 translate-middle p-1 bg-danger rounded-circle"><span class="visually-hidden">إشعارات جديدة</span></span></button>
+          <div class="dropdown-menu dropdown-menu-end shadow border-0 p-2 dash-notif">
+            <h3 class="dropdown-header fw-bold">الإشعارات</h3>
+            <a class="dropdown-item d-flex gap-2 rounded-3 py-2" href="#"><span class="icon-tile icon-sm"><i class="bi bi-calendar-check" aria-hidden="true"></i></span><span class="text-wrap"><span class="d-block small fw-semibold">تم تأكيد موعدك مع د. رناد أبو سالم</span><small class="text-body-secondary">منذ 10 دقائق</small></span></a><a class="dropdown-item d-flex gap-2 rounded-3 py-2" href="#"><span class="icon-tile icon-sm"><i class="bi bi-envelope" aria-hidden="true"></i></span><span class="text-wrap"><span class="d-block small fw-semibold">رسالة جديدة من د. رناد أبو سالم</span><small class="text-body-secondary">منذ 30 دقيقة</small></span></a><a class="dropdown-item d-flex gap-2 rounded-3 py-2" href="#"><span class="icon-tile icon-sm"><i class="bi bi-lightbulb" aria-hidden="true"></i></span><span class="text-wrap"><span class="d-block small fw-semibold">مقال جديد: طرق فعالة للتعامل مع التوتر</span><small class="text-body-secondary">منذ 5 ساعات</small></span></a>
+          </div>
+        </div>
+        <div class="dropdown">
+          <button class="btn d-flex align-items-center gap-2 p-1 pe-2 rounded-pill border-0" type="button" data-bs-toggle="dropdown" aria-expanded="false"><span class="sm-avatar">أ</span><span class="d-none d-sm-block text-start lh-sm"><b class="d-block small">أركان المصري</b><small class="text-body-secondary">مستخدم</small></span><i class="bi bi-chevron-down small" aria-hidden="true"></i></button>
+          <ul class="dropdown-menu dropdown-menu-end shadow border-0">
+            <li><a class="dropdown-item" href="settings.html"><i class="bi bi-person" aria-hidden="true"></i> الملف الشخصي</a></li>
+            <li><a class="dropdown-item" href="settings.html"><i class="bi bi-gear" aria-hidden="true"></i> الإعدادات</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item text-danger" href="index.html"><i class="bi bi-box-arrow-right" aria-hidden="true"></i> تسجيل خروج</a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+    <main class="dash-content" id="main">
+
+      <header class="d-flex flex-wrap align-items-center justify-content-between gap-3 mb-4"><div><h1 class="h3 fw-bold mb-1">المختصون</h1><p class="text-body-secondary mb-0">اختر المختص المناسب لك واحجز جلستك</p></div><div class="d-flex flex-wrap gap-2"><button class="btn btn-primary" type="button" data-bs-toggle="modal" data-bs-target="#bookModal"><i class="bi bi-calendar-plus" aria-hidden="true"></i> حجز موعد</button></div></header>
+      <div class="card sm-card mb-4"><div class="card-body"><div class="input-group"><span class="input-group-text bg-white"><i class="bi bi-search" aria-hidden="true"></i></span><input class="form-control" type="search" placeholder="ابحث عن مختص أو تخصص..." aria-label="بحث عن مختص" data-search="ddocs"></div></div></div>
+      <div class="d-flex flex-wrap gap-2 mb-4 sm-chips" role="group" aria-label="التخصصات" data-chips="ddocs"><button type="button" class="btn btn-chip active" data-value="" aria-pressed="true">الكل</button><button type="button" class="btn btn-chip" data-value="الاكتئاب|القلق" aria-pressed="false">الاكتئاب والقلق</button><button type="button" class="btn btn-chip" data-value="الأسري" aria-pressed="false">العلاقات الأسرية</button><button type="button" class="btn btn-chip" data-value="الأطفال|المراهقين" aria-pressed="false">دعم الأطفال والمراهقين</button><button type="button" class="btn btn-chip" data-value="الضغوط" aria-pressed="false">إدارة الضغوط</button><button type="button" class="btn btn-chip" data-value="الصدمات|الأزمات" aria-pressed="false">الصدمات النفسية</button><button type="button" class="btn btn-chip" data-value="الذات" aria-pressed="false">تقدير الذات</button><button type="button" class="btn btn-chip" data-value="الزوجي" aria-pressed="false">الإرشاد الزواجي</button></div>
+      <div class="row g-4" data-list="ddocs" data-filter-mode="regex"><div class="col-sm-6 col-xl-4 col-xxl-3" data-item data-name="د. رناد أبو سالم" data-text="أخصائية نفسية إكلينيكية القلق والتوتر الاكتئاب آثار الصدمات إدارة الضغوط" data-rate="4.9" data-years="7" data-when="now">
+  <article class="card sm-card doc-card h-100 text-center">
+    <div class="card-body d-flex flex-column">
+      <div class="d-flex justify-content-between align-items-center mb-2"><span class="badge rounded-pill text-bg-success-soft">متاح الآن</span><button class="btn btn-icon btn-fav" type="button" data-fav="rinad" aria-pressed="false" aria-label="حفظ د. رناد أبو سالم في المفضلة"><i class="bi bi-heart" aria-hidden="true"></i></button></div>
+      <img class="rounded-circle mx-auto mb-3 doc-avatar" src="img/d-rinad.webp" alt="د. رناد أبو سالم" width="96" height="96" loading="lazy">
+      <h3 class="h6 fw-bold mb-1">د. رناد أبو سالم</h3>
+      <p class="small text-body-secondary mb-2">أخصائية نفسية إكلينيكية</p>
+      <div class="d-flex flex-wrap justify-content-center gap-1 mb-3"><span class="badge text-bg-primary-soft fw-medium">القلق والتوتر</span><span class="badge text-bg-primary-soft fw-medium">الاكتئاب</span><span class="badge text-bg-primary-soft fw-medium">آثار الصدمات</span><span class="badge text-bg-primary-soft fw-medium">إدارة الضغوط</span></div>
+      <div class="d-flex justify-content-between small mt-auto mb-3"><span><i class="bi bi-briefcase" aria-hidden="true"></i> 7 سنوات خبرة</span><span class="fw-bold text-warning-emphasis"><i class="bi bi-star-fill text-warning" aria-hidden="true"></i> 4.9</span></div>
+      <div class="d-grid gap-2"><a class="btn btn-primary" href="#bookModal" data-bs-toggle="modal"><i class="bi bi-calendar-plus" aria-hidden="true"></i> احجز موعدًا</a></div>
+    </div>
+  </article>
+</div>
+<div class="col-sm-6 col-xl-4 col-xxl-3" data-item data-name="د. محمد الكرد" data-text="أخصائي نفسي للأطفال والمراهقين الأطفال المراهقين الدعم الأسري" data-rate="4.7" data-years="8" data-when="today">
+  <article class="card sm-card doc-card h-100 text-center">
+    <div class="card-body d-flex flex-column">
+      <div class="d-flex justify-content-between align-items-center mb-2"><span class="badge rounded-pill text-bg-primary-soft">متاح اليوم</span><button class="btn btn-icon btn-fav" type="button" data-fav="kurd" aria-pressed="false" aria-label="حفظ د. محمد الكرد في المفضلة"><i class="bi bi-heart" aria-hidden="true"></i></button></div>
+      <img class="rounded-circle mx-auto mb-3 doc-avatar" src="img/d-kurd.webp" alt="د. محمد الكرد" width="96" height="96" loading="lazy">
+      <h3 class="h6 fw-bold mb-1">د. محمد الكرد</h3>
+      <p class="small text-body-secondary mb-2">أخصائي نفسي للأطفال والمراهقين</p>
+      <div class="d-flex flex-wrap justify-content-center gap-1 mb-3"><span class="badge text-bg-primary-soft fw-medium">الأطفال</span><span class="badge text-bg-primary-soft fw-medium">المراهقين</span><span class="badge text-bg-primary-soft fw-medium">الدعم الأسري</span></div>
+      <div class="d-flex justify-content-between small mt-auto mb-3"><span><i class="bi bi-briefcase" aria-hidden="true"></i> 8 سنوات خبرة</span><span class="fw-bold text-warning-emphasis"><i class="bi bi-star-fill text-warning" aria-hidden="true"></i> 4.7</span></div>
+      <div class="d-grid gap-2"><a class="btn btn-primary" href="#bookModal" data-bs-toggle="modal"><i class="bi bi-calendar-plus" aria-hidden="true"></i> احجز موعدًا</a></div>
+    </div>
+  </article>
+</div>
+<div class="col-sm-6 col-xl-4 col-xxl-3" data-item data-name="د. لينا خالد" data-text="أخصائية علاج معرفي سلوكي CBT القلق إدارة الغضب" data-rate="4.9" data-years="6" data-when="now">
+  <article class="card sm-card doc-card h-100 text-center">
+    <div class="card-body d-flex flex-column">
+      <div class="d-flex justify-content-between align-items-center mb-2"><span class="badge rounded-pill text-bg-success-soft">متاح الآن</span><button class="btn btn-icon btn-fav" type="button" data-fav="lina" aria-pressed="false" aria-label="حفظ د. لينا خالد في المفضلة"><i class="bi bi-heart" aria-hidden="true"></i></button></div>
+      <img class="rounded-circle mx-auto mb-3 doc-avatar" src="img/d-lina.webp" alt="د. لينا خالد" width="96" height="96" loading="lazy">
+      <h3 class="h6 fw-bold mb-1">د. لينا خالد</h3>
+      <p class="small text-body-secondary mb-2">أخصائية علاج معرفي سلوكي</p>
+      <div class="d-flex flex-wrap justify-content-center gap-1 mb-3"><span class="badge text-bg-primary-soft fw-medium">CBT</span><span class="badge text-bg-primary-soft fw-medium">القلق</span><span class="badge text-bg-primary-soft fw-medium">إدارة الغضب</span></div>
+      <div class="d-flex justify-content-between small mt-auto mb-3"><span><i class="bi bi-briefcase" aria-hidden="true"></i> 6 سنوات خبرة</span><span class="fw-bold text-warning-emphasis"><i class="bi bi-star-fill text-warning" aria-hidden="true"></i> 4.9</span></div>
+      <div class="d-grid gap-2"><a class="btn btn-primary" href="#bookModal" data-bs-toggle="modal"><i class="bi bi-calendar-plus" aria-hidden="true"></i> احجز موعدًا</a></div>
+    </div>
+  </article>
+</div>
+<div class="col-sm-6 col-xl-4 col-xxl-3" data-item data-name="د. أحمد ناصر" data-text="أخصائي نفسي تطوير الذات تقدير الفرص إدارة المشاعر" data-rate="4.8" data-years="7" data-when="now">
+  <article class="card sm-card doc-card h-100 text-center">
+    <div class="card-body d-flex flex-column">
+      <div class="d-flex justify-content-between align-items-center mb-2"><span class="badge rounded-pill text-bg-success-soft">متاح الآن</span><button class="btn btn-icon btn-fav" type="button" data-fav="ahmad" aria-pressed="false" aria-label="حفظ د. أحمد ناصر في المفضلة"><i class="bi bi-heart" aria-hidden="true"></i></button></div>
+      <img class="rounded-circle mx-auto mb-3 doc-avatar" src="img/d-ahmad.webp" alt="د. أحمد ناصر" width="96" height="96" loading="lazy">
+      <h3 class="h6 fw-bold mb-1">د. أحمد ناصر</h3>
+      <p class="small text-body-secondary mb-2">أخصائي نفسي</p>
+      <div class="d-flex flex-wrap justify-content-center gap-1 mb-3"><span class="badge text-bg-primary-soft fw-medium">تطوير الذات</span><span class="badge text-bg-primary-soft fw-medium">تقدير الفرص</span><span class="badge text-bg-primary-soft fw-medium">إدارة المشاعر</span></div>
+      <div class="d-flex justify-content-between small mt-auto mb-3"><span><i class="bi bi-briefcase" aria-hidden="true"></i> 7 سنوات خبرة</span><span class="fw-bold text-warning-emphasis"><i class="bi bi-star-fill text-warning" aria-hidden="true"></i> 4.8</span></div>
+      <div class="d-grid gap-2"><a class="btn btn-primary" href="#bookModal" data-bs-toggle="modal"><i class="bi bi-calendar-plus" aria-hidden="true"></i> احجز موعدًا</a></div>
+    </div>
+  </article>
+</div>
+<div class="col-sm-6 col-xl-4 col-xxl-3" data-item data-name="د. سارة أحمد" data-text="أخصائية نفسية إكلينيكية القلق الاكتئاب إدارة الضغوط" data-rate="4.9" data-years="5" data-when="now">
+  <article class="card sm-card doc-card h-100 text-center">
+    <div class="card-body d-flex flex-column">
+      <div class="d-flex justify-content-between align-items-center mb-2"><span class="badge rounded-pill text-bg-success-soft">متاح الآن</span><button class="btn btn-icon btn-fav" type="button" data-fav="sara" aria-pressed="false" aria-label="حفظ د. سارة أحمد في المفضلة"><i class="bi bi-heart" aria-hidden="true"></i></button></div>
+      <img class="rounded-circle mx-auto mb-3 doc-avatar" src="img/d-sara.webp" alt="د. سارة أحمد" width="96" height="96" loading="lazy">
+      <h3 class="h6 fw-bold mb-1">د. سارة أحمد</h3>
+      <p class="small text-body-secondary mb-2">أخصائية نفسية إكلينيكية</p>
+      <div class="d-flex flex-wrap justify-content-center gap-1 mb-3"><span class="badge text-bg-primary-soft fw-medium">القلق</span><span class="badge text-bg-primary-soft fw-medium">الاكتئاب</span><span class="badge text-bg-primary-soft fw-medium">إدارة الضغوط</span></div>
+      <div class="d-flex justify-content-between small mt-auto mb-3"><span><i class="bi bi-briefcase" aria-hidden="true"></i> 5 سنوات خبرة</span><span class="fw-bold text-warning-emphasis"><i class="bi bi-star-fill text-warning" aria-hidden="true"></i> 4.9</span></div>
+      <div class="d-grid gap-2"><a class="btn btn-primary" href="#bookModal" data-bs-toggle="modal"><i class="bi bi-calendar-plus" aria-hidden="true"></i> احجز موعدًا</a></div>
+    </div>
+  </article>
+</div>
+<div class="col-sm-6 col-xl-4 col-xxl-3" data-item data-name="د. هبة عتفان" data-text="أخصائية الصحة النفسية الاكتئاب القلق الدعم النفسي العام" data-rate="4.7" data-years="4" data-when="tom">
+  <article class="card sm-card doc-card h-100 text-center">
+    <div class="card-body d-flex flex-column">
+      <div class="d-flex justify-content-between align-items-center mb-2"><span class="badge rounded-pill text-bg-warning-soft">متاح غدًا</span><button class="btn btn-icon btn-fav" type="button" data-fav="hiba" aria-pressed="false" aria-label="حفظ د. هبة عتفان في المفضلة"><i class="bi bi-heart" aria-hidden="true"></i></button></div>
+      <img class="rounded-circle mx-auto mb-3 doc-avatar" src="img/d-hiba.webp" alt="د. هبة عتفان" width="96" height="96" loading="lazy">
+      <h3 class="h6 fw-bold mb-1">د. هبة عتفان</h3>
+      <p class="small text-body-secondary mb-2">أخصائية الصحة النفسية</p>
+      <div class="d-flex flex-wrap justify-content-center gap-1 mb-3"><span class="badge text-bg-primary-soft fw-medium">الاكتئاب</span><span class="badge text-bg-primary-soft fw-medium">القلق</span><span class="badge text-bg-primary-soft fw-medium">الدعم النفسي العام</span></div>
+      <div class="d-flex justify-content-between small mt-auto mb-3"><span><i class="bi bi-briefcase" aria-hidden="true"></i> 4 سنوات خبرة</span><span class="fw-bold text-warning-emphasis"><i class="bi bi-star-fill text-warning" aria-hidden="true"></i> 4.7</span></div>
+      <div class="d-grid gap-2"><a class="btn btn-primary" href="#bookModal" data-bs-toggle="modal"><i class="bi bi-calendar-plus" aria-hidden="true"></i> احجز موعدًا</a></div>
+    </div>
+  </article>
+</div>
+<div class="col-sm-6 col-xl-4 col-xxl-3" data-item data-name="د. عمر المصري" data-text="أخصائي نفسي تقدير الذات إدارة الضغوط" data-rate="4.6" data-years="6" data-when="today">
+  <article class="card sm-card doc-card h-100 text-center">
+    <div class="card-body d-flex flex-column">
+      <div class="d-flex justify-content-between align-items-center mb-2"><span class="badge rounded-pill text-bg-primary-soft">متاح اليوم</span><button class="btn btn-icon btn-fav" type="button" data-fav="omar" aria-pressed="false" aria-label="حفظ د. عمر المصري في المفضلة"><i class="bi bi-heart" aria-hidden="true"></i></button></div>
+      <img class="rounded-circle mx-auto mb-3 doc-avatar" src="img/d-omar.webp" alt="د. عمر المصري" width="96" height="96" loading="lazy">
+      <h3 class="h6 fw-bold mb-1">د. عمر المصري</h3>
+      <p class="small text-body-secondary mb-2">أخصائي نفسي</p>
+      <div class="d-flex flex-wrap justify-content-center gap-1 mb-3"><span class="badge text-bg-primary-soft fw-medium">تقدير الذات</span><span class="badge text-bg-primary-soft fw-medium">إدارة الضغوط</span></div>
+      <div class="d-flex justify-content-between small mt-auto mb-3"><span><i class="bi bi-briefcase" aria-hidden="true"></i> 6 سنوات خبرة</span><span class="fw-bold text-warning-emphasis"><i class="bi bi-star-fill text-warning" aria-hidden="true"></i> 4.6</span></div>
+      <div class="d-grid gap-2"><a class="btn btn-primary" href="#bookModal" data-bs-toggle="modal"><i class="bi bi-calendar-plus" aria-hidden="true"></i> احجز موعدًا</a></div>
+    </div>
+  </article>
+</div>
+<div class="col-sm-6 col-xl-4 col-xxl-3" data-item data-name="د. ندى الحسن" data-text="أخصائية إرشاد أسري وزوجي الإرشاد الزوجي العلاقات الأسرية" data-rate="4.9" data-years="9" data-when="now">
+  <article class="card sm-card doc-card h-100 text-center">
+    <div class="card-body d-flex flex-column">
+      <div class="d-flex justify-content-between align-items-center mb-2"><span class="badge rounded-pill text-bg-success-soft">متاح الآن</span><button class="btn btn-icon btn-fav" type="button" data-fav="nada" aria-pressed="false" aria-label="حفظ د. ندى الحسن في المفضلة"><i class="bi bi-heart" aria-hidden="true"></i></button></div>
+      <img class="rounded-circle mx-auto mb-3 doc-avatar" src="img/d-nada.webp" alt="د. ندى الحسن" width="96" height="96" loading="lazy">
+      <h3 class="h6 fw-bold mb-1">د. ندى الحسن</h3>
+      <p class="small text-body-secondary mb-2">أخصائية إرشاد أسري وزوجي</p>
+      <div class="d-flex flex-wrap justify-content-center gap-1 mb-3"><span class="badge text-bg-primary-soft fw-medium">الإرشاد الزوجي</span><span class="badge text-bg-primary-soft fw-medium">العلاقات الأسرية</span></div>
+      <div class="d-flex justify-content-between small mt-auto mb-3"><span><i class="bi bi-briefcase" aria-hidden="true"></i> 9 سنوات خبرة</span><span class="fw-bold text-warning-emphasis"><i class="bi bi-star-fill text-warning" aria-hidden="true"></i> 4.9</span></div>
+      <div class="d-grid gap-2"><a class="btn btn-primary" href="#bookModal" data-bs-toggle="modal"><i class="bi bi-calendar-plus" aria-hidden="true"></i> احجز موعدًا</a></div>
+    </div>
+  </article>
+</div>
+<div class="col-sm-6 col-xl-4 col-xxl-3" data-item data-name="د. ريم شحادة" data-text="أخصائية نفسية الصدمات النفسية الدعم بعد الأزمات" data-rate="4.8" data-years="5" data-when="today">
+  <article class="card sm-card doc-card h-100 text-center">
+    <div class="card-body d-flex flex-column">
+      <div class="d-flex justify-content-between align-items-center mb-2"><span class="badge rounded-pill text-bg-primary-soft">متاح اليوم</span><button class="btn btn-icon btn-fav" type="button" data-fav="reem" aria-pressed="false" aria-label="حفظ د. ريم شحادة في المفضلة"><i class="bi bi-heart" aria-hidden="true"></i></button></div>
+      <img class="rounded-circle mx-auto mb-3 doc-avatar" src="img/d-reem.webp" alt="د. ريم شحادة" width="96" height="96" loading="lazy">
+      <h3 class="h6 fw-bold mb-1">د. ريم شحادة</h3>
+      <p class="small text-body-secondary mb-2">أخصائية نفسية</p>
+      <div class="d-flex flex-wrap justify-content-center gap-1 mb-3"><span class="badge text-bg-primary-soft fw-medium">الصدمات النفسية</span><span class="badge text-bg-primary-soft fw-medium">الدعم بعد الأزمات</span></div>
+      <div class="d-flex justify-content-between small mt-auto mb-3"><span><i class="bi bi-briefcase" aria-hidden="true"></i> 5 سنوات خبرة</span><span class="fw-bold text-warning-emphasis"><i class="bi bi-star-fill text-warning" aria-hidden="true"></i> 4.8</span></div>
+      <div class="d-grid gap-2"><a class="btn btn-primary" href="#bookModal" data-bs-toggle="modal"><i class="bi bi-calendar-plus" aria-hidden="true"></i> احجز موعدًا</a></div>
+    </div>
+  </article>
+</div></div>
+      <p class="sm-empty d-none text-center text-body-secondary py-5" data-empty="ddocs">لا يوجد مختص مطابق.</p>
+      <p class="small text-body-secondary text-center mt-5 mb-0">نسخة تجريبية: كل الأسماء والأرقام أمثلة وهمية ولا يُحفظ شيء.</p>
+    </main>
+  </div>
+</div>
+<div class="toast-container position-fixed bottom-0 start-0 p-3"><div id="smToast" class="toast align-items-center text-bg-dark border-0" role="status" aria-live="polite" aria-atomic="true"><div class="d-flex"><div class="toast-body"></div><button type="button" class="btn-close btn-close-white m-auto me-2" data-bs-dismiss="toast" aria-label="إغلاق"></button></div></div></div>
+<div class="modal fade" id="bookModal" tabindex="-1" aria-labelledby="bookModalTitle" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><form class="modal-content rounded-4 border-0 needs-validation" novalidate data-done="تم إرسال طلب الحجز. ستصلك رسالة عند تأكيده.">
+  <div class="modal-header border-0"><h2 class="modal-title h5 fw-bold" id="bookModalTitle">حجز موعد جديد</h2><button type="button" class="btn-close ms-0" data-bs-dismiss="modal" aria-label="إغلاق"></button></div>
+  <div class="modal-body pt-0">
+    <div class="mb-3"><label class="form-label fw-semibold" for="b-doc">المختص</label><select class="form-select" id="b-doc" required><option value="">اختر المختص</option><option>د. رناد أبو سالم</option><option>د. محمد الكرد</option><option>د. لينا خالد</option><option>د. أحمد ناصر</option><option>د. سارة أحمد</option><option>د. هبة عتفان</option><option>د. عمر المصري</option><option>د. ندى الحسن</option><option>د. ريم شحادة</option></select><div class="invalid-feedback">اختر المختص.</div></div>
+    <div class="row g-3 mb-3"><div class="col-sm-6"><label class="form-label fw-semibold" for="b-date">التاريخ</label><input class="form-control" type="date" id="b-date" required min="2026-12-24" value="2026-12-28"><div class="invalid-feedback">اختر تاريخًا قادمًا.</div></div><div class="col-sm-6"><label class="form-label fw-semibold" for="b-time">الوقت</label><select class="form-select" id="b-time" required><option>10:00 ص</option><option>11:00 ص</option><option>12:00 م</option><option>1:00 م</option><option>4:00 م</option><option>5:00 م</option></select></div></div>
+    <fieldset><legend class="form-label fw-semibold fs-6">نوع الجلسة</legend><div class="d-flex flex-wrap gap-2"><input type="radio" class="btn-check" name="b-kind" id="b-k1" checked><label class="btn btn-chip" for="b-k1"><i class="bi bi-camera-video" aria-hidden="true"></i> جلسة عبر الإنترنت</label><input type="radio" class="btn-check" name="b-kind" id="b-k2"><label class="btn btn-chip" for="b-k2"><i class="bi bi-headset" aria-hidden="true"></i> جلسة صوتية</label></div></fieldset></div>
+  <div class="modal-footer border-0"><button type="button" class="btn btn-light" data-bs-dismiss="modal">إلغاء</button><button class="btn btn-primary" type="submit"><i class="bi bi-calendar-plus" aria-hidden="true"></i> تأكيد الحجز</button></div>
+</form></div></div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مراجعة طلب د. يوسف عابد | Safe Mind</title>
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="css/theme.css">
+</head>
+<body class="dash-body">
+<div class="dash dash-admin">
+  <div class="dash-side">
+    <aside class="offcanvas-lg offcanvas-start dash-sidebar" tabindex="-1" id="dashNav" aria-labelledby="dashNavLabel">
+      <div class="offcanvas-header"><a class="sm-logo " href="admin-dashboard.html" aria-label="Safe Mind، الصفحة الرئيسية"><img src="assets/logo.svg" alt="" width="40" height="40"><span>Safe Mind<small>SUPPORT • HEAL • THRIVE</small></span></a><button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#dashNav" aria-label="إغلاق"></button></div>
+      <div class="offcanvas-body d-flex flex-column">
+        <div class="d-none d-lg-block px-2 pb-4"><a class="sm-logo " href="admin-dashboard.html" aria-label="Safe Mind، الصفحة الرئيسية"><img src="assets/logo.svg" alt="" width="40" height="40"><span>Safe Mind<small>SUPPORT • HEAL • THRIVE</small></span></a></div>
+        <span class="badge text-bg-dark align-self-start mx-2 mb-3"><i class="bi bi-shield-lock" aria-hidden="true"></i> لوحة الإدارة</span>
+        <h2 class="visually-hidden" id="dashNavLabel">لوحة الإدارة</h2>
+        <nav class="nav nav-pills flex-column gap-1 dash-nav" aria-label="لوحة الإدارة">
+          <a class="nav-link" href="admin-dashboard.html"><i class="bi bi-speedometer2" aria-hidden="true"></i> نظرة عامة</a>
+          <a class="nav-link active" aria-current="page" href="admin-requests.html"><i class="bi bi-patch-check" aria-hidden="true"></i> طلبات الاعتماد<span class="badge rounded-pill bg-danger ms-auto">4<span class="visually-hidden"> جديدة</span></span></a>
+          <a class="nav-link" href="admin-specialists.html"><i class="bi bi-person-badge" aria-hidden="true"></i> المختصون</a>
+          <a class="nav-link" href="admin-users.html"><i class="bi bi-people" aria-hidden="true"></i> المستخدمون</a>
+          <a class="nav-link" href="admin-sessions.html"><i class="bi bi-calendar-check" aria-hidden="true"></i> الجلسات</a>
+          <a class="nav-link" href="admin-articles.html"><i class="bi bi-journal-text" aria-hidden="true"></i> المقالات</a>
+          <a class="nav-link" href="admin-messages.html"><i class="bi bi-envelope" aria-hidden="true"></i> رسائل التواصل<span class="badge rounded-pill bg-danger ms-auto">3<span class="visually-hidden"> جديدة</span></span></a>
+          <a class="nav-link" href="admin-reports.html"><i class="bi bi-bar-chart-line" aria-hidden="true"></i> التقارير</a>
+          <a class="nav-link" href="admin-settings.html"><i class="bi bi-gear" aria-hidden="true"></i> إعدادات المنصة</a>
+        </nav>
+        <div class="mt-auto pt-4 border-top"><a class="nav-link dash-out" href="index.html"><i class="bi bi-box-arrow-right" aria-hidden="true"></i> تسجيل خروج</a></div>
+      </div>
+    </aside>
+  </div>
+  <div class="dash-main">
+    <header class="dash-top">
+      <button class="btn btn-icon btn-light d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#dashNav" aria-controls="dashNav" aria-label="القائمة"><i class="bi bi-list" aria-hidden="true"></i></button>
+      <form class="dash-search d-none d-md-block" role="search"><div class="input-group"><span class="input-group-text bg-white border-end-0"><i class="bi bi-search text-primary" aria-hidden="true"></i></span><input class="form-control border-start-0" type="search" placeholder="ابحث عن مستخدم أو مختص أو مقال..." aria-label="بحث"></div></form>
+      <div class="ms-auto d-flex align-items-center gap-2">
+        <a class="btn btn-icon btn-light position-relative" href="admin-messages.html" aria-label="الرسائل"><i class="bi bi-envelope" aria-hidden="true"></i><span class="position-absolute top-0 start-0 translate-middle badge rounded-pill bg-danger">3</span></a>
+        <div class="dropdown">
+          <button class="btn btn-icon btn-light position-relative" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="الإشعارات"><i class="bi bi-bell" aria-hidden="true"></i><span class="position-absolute top-0 start-0 translate-middle p-1 bg-danger rounded-circle"><span class="visually-hidden">إشعارات جديدة</span></span></button>
+          <div class="dropdown-menu dropdown-menu-end shadow border-0 p-2 dash-notif">
+            <h3 class="dropdown-header fw-bold">الإشعارات</h3>
+            <a class="dropdown-item d-flex gap-2 rounded-3 py-2" href="#"><span class="icon-tile icon-sm"><i class="bi bi-patch-check" aria-hidden="true"></i></span><span class="text-wrap"><span class="d-block small fw-semibold">طلب اعتماد جديد من د. يوسف عابد</span><small class="text-body-secondary">منذ 20 دقيقة</small></span></a><a class="dropdown-item d-flex gap-2 rounded-3 py-2" href="#"><span class="icon-tile icon-sm"><i class="bi bi-flag" aria-hidden="true"></i></span><span class="text-wrap"><span class="d-block small fw-semibold">بلاغ جديد عن محادثة في مجموعة الدعم</span><small class="text-body-secondary">منذ ساعة</small></span></a><a class="dropdown-item d-flex gap-2 rounded-3 py-2" href="#"><span class="icon-tile icon-sm"><i class="bi bi-envelope" aria-hidden="true"></i></span><span class="text-wrap"><span class="d-block small fw-semibold">رسالة تواصل جديدة: دعم فني</span><small class="text-body-secondary">منذ 3 ساعات</small></span></a>
+          </div>
+        </div>
+        <div class="dropdown">
+          <button class="btn d-flex align-items-center gap-2 p-1 pe-2 rounded-pill border-0" type="button" data-bs-toggle="dropdown" aria-expanded="false"><span class="sm-avatar bg-dark text-white">ه</span><span class="d-none d-sm-block text-start lh-sm"><b class="d-block small">هالة منصور</b><small class="text-body-secondary">مديرة المنصة</small></span><i class="bi bi-chevron-down small" aria-hidden="true"></i></button>
+          <ul class="dropdown-menu dropdown-menu-end shadow border-0">
+            <li><a class="dropdown-item" href="admin-settings.html"><i class="bi bi-person" aria-hidden="true"></i> الملف الشخصي</a></li>
+            <li><a class="dropdown-item" href="admin-settings.html"><i class="bi bi-gear" aria-hidden="true"></i> الإعدادات</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item text-danger" href="index.html"><i class="bi bi-box-arrow-right" aria-hidden="true"></i> تسجيل خروج</a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+    <main class="dash-content" id="main">
+
+      <a class="d-inline-flex align-items-center gap-1 mb-3" href="admin-requests.html"><i class="bi bi-chevron-right" aria-hidden="true"></i> العودة إلى الطلبات</a>
+      <section class="card sm-card mb-4" data-item data-status="pending"><div class="card-body p-4 d-flex flex-wrap align-items-center gap-3"><span class="sm-avatar sm-avatar-lg">ي</span><div class="flex-grow-1"><h1 class="h3 fw-bold mb-1">د. يوسف عابد</h1><p class="text-body-secondary mb-1">علم نفس إكلينيكي • 9 سنوات خبرة • قدّم الطلب 22 ديسمبر 2026</p><span class="badge rounded-pill text-bg-warning-soft" data-status-badge>قيد المراجعة</span></div>
+        <div class="d-flex flex-wrap gap-2"><button type="button" class="btn btn-success" data-confirm="اعتماد الحساب" data-confirm-text="سيظهر د. يوسف عابد في قائمة المختصين ويستطيع استقبال الحجوزات." data-confirm-ok="اعتماد" data-confirm-tone="success" data-set-status="approved" data-set-label="معتمد" data-set-tone="success" data-done-msg="تم اعتماد د. يوسف عابد."><i class="bi bi-check-lg" aria-hidden="true"></i> اعتماد الحساب</button><button type="button" class="btn btn-outline-danger" data-confirm="رفض الطلب" data-confirm-text="سيصل إلى د. يوسف عابد بريد بسبب الرفض، ويمكنه تعديل بياناته وإعادة التقديم." data-confirm-ok="رفض الطلب" data-confirm-tone="danger" data-reason data-set-status="rejected" data-set-label="مرفوض" data-set-tone="danger" data-done-msg="تم رفض طلب د. يوسف عابد."><i class="bi bi-x-lg" aria-hidden="true"></i> رفض الطلب</button><button type="button" class="btn btn-light" data-soon="طلب معلومات إضافية من المتقدم"><i class="bi bi-chat-dots" aria-hidden="true"></i> طلب معلومات</button></div></div></section>
+      <div class="row g-4">
+        <div class="col-xl-7 d-grid gap-4 align-content-start">
+          <section class="card sm-card "><div class="card-body p-4"><div class="d-flex align-items-center justify-content-between gap-2 mb-3"><h2 class="h5 fw-bold mb-0 d-flex align-items-center gap-2"><span class="icon-tile icon-sm"><i class="bi bi-person" aria-hidden="true"></i></span>بيانات المتقدم</h2></div><dl class="row mb-0 sm-dl"><dt class="col-sm-4 text-body-secondary fw-medium">الاسم الكامل</dt><dd class="col-sm-8">د. يوسف عابد</dd><dt class="col-sm-4 text-body-secondary fw-medium">البريد الإلكتروني</dt><dd class="col-sm-8"><bdi dir="ltr">yousef.abed@example.com</bdi></dd><dt class="col-sm-4 text-body-secondary fw-medium">التخصص</dt><dd class="col-sm-8">علم نفس إكلينيكي</dd><dt class="col-sm-4 text-body-secondary fw-medium">رقم الترخيص</dt><dd class="col-sm-8"><bdi dir="ltr">PS-PSY-2291</bdi></dd><dt class="col-sm-4 text-body-secondary fw-medium">جهة الترخيص</dt><dd class="col-sm-8">وزارة الصحة الفلسطينية</dd><dt class="col-sm-4 text-body-secondary fw-medium">المؤهل</dt><dd class="col-sm-8">دكتوراه في علم النفس الإكلينيكي، جامعة الأزهر - غزة</dd><dt class="col-sm-4 text-body-secondary fw-medium">سنوات الخبرة</dt><dd class="col-sm-8">9 سنوات</dd><dt class="col-sm-4 text-body-secondary fw-medium">لغات الجلسات</dt><dd class="col-sm-8">العربية، الإنجليزية</dd></dl></div></section>
+          <section class="card sm-card "><div class="card-body p-4"><div class="d-flex align-items-center justify-content-between gap-2 mb-3"><h2 class="h5 fw-bold mb-0 d-flex align-items-center gap-2"><span class="icon-tile icon-sm"><i class="bi bi-file-earmark-text" aria-hidden="true"></i></span>الوثائق المرفقة</h2></div><ul class="list-group list-group-flush"><li class="list-group-item d-flex align-items-center gap-3 px-0"><i class="bi bi-file-earmark-pdf fs-3 text-danger" aria-hidden="true"></i><span class="flex-grow-1"><b class="d-block small">صورة الترخيص المهني.pdf</b><small class="text-body-secondary">1.2 ميغابايت</small></span><button type="button" class="btn btn-sm btn-light" data-soon="عرض الوثيقة"><i class="bi bi-eye" aria-hidden="true"></i> عرض</button></li><li class="list-group-item d-flex align-items-center gap-3 px-0"><i class="bi bi-file-earmark-image fs-3 text-primary" aria-hidden="true"></i><span class="flex-grow-1"><b class="d-block small">الشهادة الجامعية.jpg</b><small class="text-body-secondary">860 كيلوبايت</small></span><button type="button" class="btn btn-sm btn-light" data-soon="عرض الوثيقة"><i class="bi bi-eye" aria-hidden="true"></i> عرض</button></li><li class="list-group-item d-flex align-items-center gap-3 px-0"><i class="bi bi-file-earmark-pdf fs-3 text-danger" aria-hidden="true"></i><span class="flex-grow-1"><b class="d-block small">السيرة الذاتية.pdf</b><small class="text-body-secondary">420 كيلوبايت</small></span><button type="button" class="btn btn-sm btn-light" data-soon="عرض الوثيقة"><i class="bi bi-eye" aria-hidden="true"></i> عرض</button></li></ul></div></section>
+        </div>
+        <div class="col-xl-5 d-grid gap-4 align-content-start">
+          <section class="card sm-card "><div class="card-body p-4"><div class="d-flex align-items-center justify-content-between gap-2 mb-3"><h2 class="h5 fw-bold mb-0 d-flex align-items-center gap-2"><span class="icon-tile icon-sm"><i class="bi bi-list-check" aria-hidden="true"></i></span>قائمة التحقق</h2></div><div class="form-check mb-2"><input class="form-check-input" type="checkbox" id="ch1" checked><label class="form-check-label" for="ch1">رقم الترخيص مطابق لسجل الجهة المانحة</label></div><div class="form-check mb-2"><input class="form-check-input" type="checkbox" id="ch2" checked><label class="form-check-label" for="ch2">الاسم في الترخيص مطابق لاسم الحساب</label></div><div class="form-check mb-2"><input class="form-check-input" type="checkbox" id="ch3"><label class="form-check-label" for="ch3">الترخيص ساري المفعول</label></div><div class="form-check mb-2"><input class="form-check-input" type="checkbox" id="ch4"><label class="form-check-label" for="ch4">المؤهل العلمي موثّق</label></div><div class="form-check mb-2"><input class="form-check-input" type="checkbox" id="ch5"><label class="form-check-label" for="ch5">أُجريت مقابلة تعريفية قصيرة</label></div></div></section>
+          <form class="needs-validation" novalidate data-done="حُفظت الملاحظة الداخلية."><section class="card sm-card "><div class="card-body p-4"><div class="d-flex align-items-center justify-content-between gap-2 mb-3"><h2 class="h5 fw-bold mb-0 d-flex align-items-center gap-2"><span class="icon-tile icon-sm"><i class="bi bi-sticky" aria-hidden="true"></i></span>ملاحظات داخلية</h2></div><label class="visually-hidden" for="rn">ملاحظة</label><textarea class="form-control mb-2" id="rn" rows="3" required placeholder="تظهر لفريق الإدارة فقط..."></textarea><div class="invalid-feedback mb-2">اكتب الملاحظة أولًا.</div><button class="btn btn-outline-primary" type="submit">حفظ الملاحظة</button></div></section></form>
+          <section class="card sm-card "><div class="card-body p-4"><div class="d-flex align-items-center justify-content-between gap-2 mb-3"><h2 class="h5 fw-bold mb-0 d-flex align-items-center gap-2"><span class="icon-tile icon-sm"><i class="bi bi-clock-history" aria-hidden="true"></i></span>سجل الطلب</h2></div><ul class="list-unstyled sm-timeline mb-0"><li><b class="d-block small">تم استلام الطلب</b><small class="text-body-secondary">22 ديسمبر 2026، 9:40 ص</small></li><li><b class="d-block small">هالة منصور فتحت الطلب للمراجعة</b><small class="text-body-secondary">اليوم، 10:05 ص</small></li></ul></div></section>
+        </div>
+      </div>
+      <p class="small text-body-secondary text-center mt-5 mb-0">نسخة تجريبية: كل الأسماء والأرقام أمثلة وهمية ولا يُحفظ شيء.</p>
+    </main>
+  </div>
+</div>
+<div class="toast-container position-fixed bottom-0 start-0 p-3"><div id="smToast" class="toast align-items-center text-bg-dark border-0" role="status" aria-live="polite" aria-atomic="true"><div class="d-flex"><div class="toast-body"></div><button type="button" class="btn-close btn-close-white m-auto me-2" data-bs-dismiss="toast" aria-label="إغلاق"></button></div></div></div>
+<div class="modal fade" id="confirmModal" tabindex="-1" aria-labelledby="confirmTitle" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><form class="modal-content rounded-4 border-0 confirm-form" novalidate>
+  <div class="modal-header border-0"><h2 class="modal-title h5 fw-bold" id="confirmTitle" data-c="title"></h2><button type="button" class="btn-close ms-0" data-bs-dismiss="modal" aria-label="إغلاق"></button></div>
+  <div class="modal-body pt-0"><p data-c="text" class="mb-3"></p><div data-c="reason" hidden><label class="form-label fw-semibold" for="c-reason">السبب (يصل إلى صاحب الحساب)</label><textarea class="form-control" id="c-reason" rows="3" placeholder="مثال: رقم الترخيص غير مطابق لسجل النقابة"></textarea><div class="invalid-feedback">اكتب السبب.</div></div></div>
+  <div class="modal-footer border-0"><button type="button" class="btn btn-light" data-bs-dismiss="modal">إلغاء</button><button type="submit" class="btn btn-primary" data-c="ok">تأكيد</button></div>
+</form></div></div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

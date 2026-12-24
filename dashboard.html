@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لوحة التحكم | Safe Mind</title>
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="css/theme.css">
+</head>
+<body class="dash-body">
+<div class="dash">
+  <div class="dash-side">
+    <aside class="offcanvas-lg offcanvas-start dash-sidebar" tabindex="-1" id="dashNav" aria-labelledby="dashNavLabel">
+      <div class="offcanvas-header"><a class="sm-logo " href="dashboard.html" aria-label="Safe Mind، الصفحة الرئيسية"><img src="assets/logo.svg" alt="" width="40" height="40"><span>Safe Mind<small>SUPPORT • HEAL • THRIVE</small></span></a><button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#dashNav" aria-label="إغلاق"></button></div>
+      <div class="offcanvas-body d-flex flex-column">
+        <div class="d-none d-lg-block px-2 pb-4"><a class="sm-logo " href="dashboard.html" aria-label="Safe Mind، الصفحة الرئيسية"><img src="assets/logo.svg" alt="" width="40" height="40"><span>Safe Mind<small>SUPPORT • HEAL • THRIVE</small></span></a></div>
+        
+        <h2 class="visually-hidden" id="dashNavLabel">لوحة المستخدم</h2>
+        <nav class="nav nav-pills flex-column gap-1 dash-nav" aria-label="لوحة المستخدم">
+          <a class="nav-link active" aria-current="page" href="dashboard.html"><i class="bi bi-house" aria-hidden="true"></i> لوحة التحكم</a>
+          <a class="nav-link" href="mood.html"><i class="bi bi-heart-pulse" aria-hidden="true"></i> تتبع حالتي النفسية</a>
+          <a class="nav-link" href="chats.html"><i class="bi bi-chat-dots" aria-hidden="true"></i> المحادثات</a>
+          <a class="nav-link" href="exercises.html"><i class="bi bi-lightbulb" aria-hidden="true"></i> تمارين الدعم</a>
+          <a class="nav-link" href="dash-doctors.html"><i class="bi bi-person-badge" aria-hidden="true"></i> المختصون</a>
+          <a class="nav-link" href="appointments.html"><i class="bi bi-calendar-check" aria-hidden="true"></i> مواعيدي</a>
+          <a class="nav-link" href="trusted.html"><i class="bi bi-person-lines-fill" aria-hidden="true"></i> جهة الاتصال الموثوقة</a>
+          <a class="nav-link text-danger" href="emergency.html"><i class="bi bi-bell" aria-hidden="true"></i> زر الطوارئ</a>
+          <a class="nav-link" href="settings.html"><i class="bi bi-gear" aria-hidden="true"></i> الإعدادات</a>
+        </nav>
+        <div class="mt-auto pt-4 border-top"><a class="nav-link dash-out" href="index.html"><i class="bi bi-box-arrow-right" aria-hidden="true"></i> تسجيل خروج</a></div>
+      </div>
+    </aside>
+  </div>
+  <div class="dash-main">
+    <header class="dash-top">
+      <button class="btn btn-icon btn-light d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#dashNav" aria-controls="dashNav" aria-label="القائمة"><i class="bi bi-list" aria-hidden="true"></i></button>
+      <form class="dash-search d-none d-md-block" role="search"><div class="input-group"><span class="input-group-text bg-white border-end-0"><i class="bi bi-search text-primary" aria-hidden="true"></i></span><input class="form-control border-start-0" type="search" placeholder="ابحث عن مختص أو تمرين..." aria-label="بحث"></div></form>
+      <div class="ms-auto d-flex align-items-center gap-2">
+        <a class="btn btn-icon btn-light position-relative" href="chats.html" aria-label="الرسائل"><i class="bi bi-envelope" aria-hidden="true"></i><span class="position-absolute top-0 start-0 translate-middle badge rounded-pill bg-danger">2</span></a>
+        <div class="dropdown">
+          <button class="btn btn-icon btn-light position-relative" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="الإشعارات"><i class="bi bi-bell" aria-hidden="true"></i><span class="position-absolute top-0 start-0 translate-middle p-1 bg-danger rounded-circle"><span class="visually-hidden">إشعارات جديدة</span></span></button>
+          <div class="dropdown-menu dropdown-menu-end shadow border-0 p-2 dash-notif">
+            <h3 class="dropdown-header fw-bold">الإشعارات</h3>
+            <a class="dropdown-item d-flex gap-2 rounded-3 py-2" href="#"><span class="icon-tile icon-sm"><i class="bi bi-calendar-check" aria-hidden="true"></i></span><span class="text-wrap"><span class="d-block small fw-semibold">تم تأكيد موعدك مع د. رناد أبو سالم</span><small class="text-body-secondary">منذ 10 دقائق</small></span></a><a class="dropdown-item d-flex gap-2 rounded-3 py-2" href="#"><span class="icon-tile icon-sm"><i class="bi bi-envelope" aria-hidden="true"></i></span><span class="text-wrap"><span class="d-block small fw-semibold">رسالة جديدة من د. رناد أبو سالم</span><small class="text-body-secondary">منذ 30 دقيقة</small></span></a><a class="dropdown-item d-flex gap-2 rounded-3 py-2" href="#"><span class="icon-tile icon-sm"><i class="bi bi-lightbulb" aria-hidden="true"></i></span><span class="text-wrap"><span class="d-block small fw-semibold">مقال جديد: طرق فعالة للتعامل مع التوتر</span><small class="text-body-secondary">منذ 5 ساعات</small></span></a>
+          </div>
+        </div>
+        <div class="dropdown">
+          <button class="btn d-flex align-items-center gap-2 p-1 pe-2 rounded-pill border-0" type="button" data-bs-toggle="dropdown" aria-expanded="false"><span class="sm-avatar">أ</span><span class="d-none d-sm-block text-start lh-sm"><b class="d-block small">أركان المصري</b><small class="text-body-secondary">مستخدم</small></span><i class="bi bi-chevron-down small" aria-hidden="true"></i></button>
+          <ul class="dropdown-menu dropdown-menu-end shadow border-0">
+            <li><a class="dropdown-item" href="settings.html"><i class="bi bi-person" aria-hidden="true"></i> الملف الشخصي</a></li>
+            <li><a class="dropdown-item" href="settings.html"><i class="bi bi-gear" aria-hidden="true"></i> الإعدادات</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item text-danger" href="index.html"><i class="bi bi-box-arrow-right" aria-hidden="true"></i> تسجيل خروج</a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+    <main class="dash-content" id="main">
+
+      <section class="dash-hero mb-4"><div class="row align-items-center g-0"><div class="col-md-7 p-4 p-lg-5"><h1 class="h2 fw-bold">مرحبًا، أركان 👋</h1><p class="mb-0">هذه مساحتك الآمنة للاهتمام بصحتك النفسية، ومتابعة مشاعرك، والحصول على الدعم الذي تحتاجه.</p></div><div class="col-md-5 align-self-stretch"><img class="w-100 h-100 object-fit-cover" src="img/u-hero.webp" alt="رسم لشاب يتأمل الغروب فوق مدينته"></div></div></section>
+      <div class="row g-4">
+        <div class="col-xl-8"><section class="card sm-card h-100"><div class="card-body p-4"><div class="d-flex align-items-center justify-content-between gap-2 mb-3"><h2 class="h5 fw-bold mb-0 d-flex align-items-center gap-2"><span class="icon-tile icon-sm"><i class="bi bi-bar-chart" aria-hidden="true"></i></span>مستوى التقدم النفسي</h2></div><div class="d-flex flex-wrap align-items-center gap-4 mb-4"><div class="sm-ring" style="--p:74" role="img" aria-label="74 بالمئة، في تحسن"><b>74%</b><small>في تحسن</small></div><p class="mb-0 flex-grow-1" style="flex-basis:14rem">أحسنت! حالتك هذا الأسبوع أفضل من الأسبوع الماضي. استمر في ممارسة أنشطتك المفضلة.</p></div>
+          <div class="row g-2 small"><div class="col-sm-4"><div class="bg-body-tertiary rounded-3 p-3 h-100"><i class="bi bi-heart-pulse text-primary" aria-hidden="true"></i> تحسن مستوى التوتر <b class="d-block text-success mt-1">+29%</b></div></div><div class="col-sm-4"><div class="bg-body-tertiary rounded-3 p-3 h-100"><i class="bi bi-moon text-primary" aria-hidden="true"></i> تحسن جودة النوم <b class="d-block text-success mt-1">+34%</b></div></div><div class="col-sm-4"><div class="bg-body-tertiary rounded-3 p-3 h-100"><i class="bi bi-list-check text-primary" aria-hidden="true"></i> تمارين هذا الشهر <b class="d-block text-success mt-1">5 من 12</b></div></div></div></div></section></div>
+        <div class="col-xl-4"><section class="card sm-card h-100"><div class="card-body p-4"><div class="d-flex align-items-center justify-content-between gap-2 mb-3"><h2 class="h5 fw-bold mb-0 d-flex align-items-center gap-2"><span class="icon-tile icon-sm"><i class="bi bi-calendar-check" aria-hidden="true"></i></span>موعدي القادم</h2></div><div class="d-flex align-items-center gap-3 mb-3"><img class="rounded-circle object-fit-cover flex-none" src="img/d-rinad.webp" alt="" width="52" height="52" loading="lazy"><div><h3 class="h6 fw-bold mb-0">د. رناد أبو سالم</h3><small class="text-body-secondary">أخصائية نفسية إكلينيكية</small></div></div><p class="mb-1"><i class="bi bi-calendar-check text-primary" aria-hidden="true"></i> الجمعة، 25 ديسمبر 2026</p><p><i class="bi bi-clock text-primary" aria-hidden="true"></i> الساعة 12:00 م</p><a class="btn btn-primary w-100" href="appointments.html">عرض التفاصيل <i class="bi bi-arrow-left" aria-hidden="true"></i></a></div></section></div>
+        <div class="col-xl-7"><section class="card sm-card h-100"><div class="card-body p-4"><div class="d-flex align-items-center justify-content-between gap-2 mb-3"><h2 class="h5 fw-bold mb-0 d-flex align-items-center gap-2"><span class="icon-tile icon-sm"><i class="bi bi-graph-up" aria-hidden="true"></i></span>تطور حالتك المزاجية</h2></div><svg class="sm-chart" viewBox="0 0 560 220" role="img" aria-label="المزاج في آخر 7 أيام: الأربعاء: عادي، الخميس: جيد، الجمعة: جيد، السبت: عادي، الأحد: عادي، الاثنين: ممتاز، أمس: جيد">
+<line class="grid" x1="30" x2="504" y1="186" y2="186"/><text class="yl" x="552" y="190" text-anchor="end">سيئ</text><line class="grid" x1="30" x2="504" y1="143.5" y2="143.5"/><text class="yl" x="552" y="147.5" text-anchor="end">متعب</text><line class="grid" x1="30" x2="504" y1="101" y2="101"/><text class="yl" x="552" y="105" text-anchor="end">عادي</text><line class="grid" x1="30" x2="504" y1="58.5" y2="58.5"/><text class="yl" x="552" y="62.5" text-anchor="end">جيد</text><line class="grid" x1="30" x2="504" y1="16" y2="16"/><text class="yl" x="552" y="20" text-anchor="end">ممتاز</text>
+<path class="area" d="M496,186 L496,101 L418.3333333333333,58.5 L340.66666666666663,58.5 L263,101 L185.33333333333331,101 L107.66666666666669,16 L30,58.5 L30,186Z"/>
+<polyline class="line" points="496,101 418.3333333333333,58.5 340.66666666666663,58.5 263,101 185.33333333333331,101 107.66666666666669,16 30,58.5"/>
+<circle cx="496" cy="101" r="5"><title>الأربعاء</title></circle><text class="xl" x="496" y="210" text-anchor="middle">الأربعاء</text><circle cx="418.3333333333333" cy="58.5" r="5"><title>الخميس</title></circle><text class="xl" x="418.3333333333333" y="210" text-anchor="middle">الخميس</text><circle cx="340.66666666666663" cy="58.5" r="5"><title>الجمعة</title></circle><text class="xl" x="340.66666666666663" y="210" text-anchor="middle">الجمعة</text><circle cx="263" cy="101" r="5"><title>السبت</title></circle><text class="xl" x="263" y="210" text-anchor="middle">السبت</text><circle cx="185.33333333333331" cy="101" r="5"><title>الأحد</title></circle><text class="xl" x="185.33333333333331" y="210" text-anchor="middle">الأحد</text><circle cx="107.66666666666669" cy="16" r="5"><title>الاثنين</title></circle><text class="xl" x="107.66666666666669" y="210" text-anchor="middle">الاثنين</text><circle cx="30" cy="58.5" r="5"><title>أمس</title></circle><text class="xl" x="30" y="210" text-anchor="middle">أمس</text>
+</svg></div></section></div>
+        <div class="col-xl-5"><section class="card sm-card h-100"><div class="card-body p-4"><div class="d-flex align-items-center justify-content-between gap-2 mb-3"><h2 class="h5 fw-bold mb-0 d-flex align-items-center gap-2"><span class="icon-tile icon-sm"><i class="bi bi-heart" aria-hidden="true"></i></span>كيف تشعر اليوم؟</h2></div><p class="text-body-secondary">اختر الحالة الأقرب لشعورك الآن، وسنساعدك على تتبّعها.</p><div class="sm-moods" role="radiogroup" aria-label="كيف تشعر اليوم؟"><input type="radio" class="btn-check" name="mood-quick" id="mood-quick-5" value="5"><label class="btn" for="mood-quick-5" style="--c:#14906b"><i class="bi bi-emoji-laughing" aria-hidden="true"></i><span>ممتاز</span></label><input type="radio" class="btn-check" name="mood-quick" id="mood-quick-4" value="4" checked><label class="btn" for="mood-quick-4" style="--c:#6e45e2"><i class="bi bi-emoji-smile" aria-hidden="true"></i><span>جيد</span></label><input type="radio" class="btn-check" name="mood-quick" id="mood-quick-3" value="3"><label class="btn" for="mood-quick-3" style="--c:#d9920f"><i class="bi bi-emoji-neutral" aria-hidden="true"></i><span>عادي</span></label><input type="radio" class="btn-check" name="mood-quick" id="mood-quick-2" value="2"><label class="btn" for="mood-quick-2" style="--c:#8a7bb8"><i class="bi bi-emoji-frown" aria-hidden="true"></i><span>متعب</span></label><input type="radio" class="btn-check" name="mood-quick" id="mood-quick-1" value="1"><label class="btn" for="mood-quick-1" style="--c:#d9486a"><i class="bi bi-emoji-tear" aria-hidden="true"></i><span>سيئ</span></label></div><a class="btn btn-primary w-100 mt-3" href="mood.html">سجّل حالتي</a></div></section></div>
+      </div>
+      <blockquote class="sm-quote card sm-card p-4 mt-4 mb-0"><i class="bi bi-quote text-primary fs-3" aria-hidden="true"></i> التعافي ليس أن تكون بخير دائمًا، بل أن تتعلم كيف تتوازن رغم التحديات.</blockquote>
+      <section class="sm-sos d-flex flex-wrap align-items-center gap-3 mt-4"><span class="icon-tile icon-danger"><i class="bi bi-bell" aria-hidden="true"></i></span><div class="flex-grow-1"><h2 class="h5 fw-bold mb-1">زر الطوارئ</h2><p class="mb-0 small">في حال شعورك بأزمة نفسية أو حاجة إلى دعم فوري، اضغط هنا لمعرفة كيف تحصل على المساعدة.</p></div><a class="btn btn-danger" href="emergency.html"><i class="bi bi-telephone" aria-hidden="true"></i> طلب مساعدة فورية</a></section>
+      <p class="small text-body-secondary text-center mt-5 mb-0">نسخة تجريبية: كل الأسماء والأرقام أمثلة وهمية ولا يُحفظ شيء.</p>
+    </main>
+  </div>
+</div>
+<div class="toast-container position-fixed bottom-0 start-0 p-3"><div id="smToast" class="toast align-items-center text-bg-dark border-0" role="status" aria-live="polite" aria-atomic="true"><div class="d-flex"><div class="toast-body"></div><button type="button" class="btn-close btn-close-white m-auto me-2" data-bs-dismiss="toast" aria-label="إغلاق"></button></div></div></div>
+<div class="modal fade" id="breathe" tabindex="-1" aria-labelledby="breatheTitle" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content rounded-4 border-0 text-center p-4">
+  <button type="button" class="btn-close ms-auto" data-bs-dismiss="modal" aria-label="إغلاق"></button>
+  <h2 class="h4 fw-bold" id="breatheTitle">تمرين تنفس هادئ</h2><p class="text-body-secondary">تابع الدائرة: شهيق مع اتساعها، وزفير مع انكماشها.</p>
+  <div class="sm-breathe mx-auto my-4" aria-hidden="true"><span></span></div>
+  <p class="fw-semibold mb-0" data-breathe-text aria-live="polite">شهيق... 4 ثوانٍ</p>
+</div></div></div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

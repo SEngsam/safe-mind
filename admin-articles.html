@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>المقالات | Safe Mind</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/theme.css">
+</head>
+
+<body class="dash-body">
+  <div class="dash dash-admin">
+    <div class="dash-side">
+      <aside class="offcanvas-lg offcanvas-start dash-sidebar" tabindex="-1" id="dashNav"
+        aria-labelledby="dashNavLabel">
+        <div class="offcanvas-header"><a class="sm-logo " href="admin-dashboard.html"
+            aria-label="Safe Mind، الصفحة الرئيسية"><img src="assets/logo.svg" alt="" width="40" height="40"><span>Safe
+              Mind<small>SUPPORT • HEAL • THRIVE</small></span></a><button type="button" class="btn-close"
+            data-bs-dismiss="offcanvas" data-bs-target="#dashNav" aria-label="إغلاق"></button></div>
+        <div class="offcanvas-body d-flex flex-column">
+          <div class="d-none d-lg-block px-2 pb-4"><a class="sm-logo " href="admin-dashboard.html"
+              aria-label="Safe Mind، الصفحة الرئيسية"><img src="assets/logo.svg" alt="" width="40"
+                height="40"><span>Safe Mind<small>SUPPORT • HEAL • THRIVE</small></span></a></div>
+          <span class="badge text-bg-dark align-self-start mx-2 mb-3"><i class="bi bi-shield-lock"
+              aria-hidden="true"></i> لوحة الإدارة</span>
+          <h2 class="visually-hidden" id="dashNavLabel">لوحة الإدارة</h2>
+          <nav class="nav nav-pills flex-column gap-1 dash-nav" aria-label="لوحة الإدارة">
+            <a class="nav-link" href="admin-dashboard.html"><i class="bi bi-speedometer2" aria-hidden="true"></i> نظرة
+              عامة</a>
+            <a class="nav-link" href="admin-requests.html"><i class="bi bi-patch-check" aria-hidden="true"></i> طلبات
+              الاعتماد<span class="badge rounded-pill bg-danger ms-auto">4<span class="visually-hidden">
+                  جديدة</span></span></a>
+            <a class="nav-link" href="admin-specialists.html"><i class="bi bi-person-badge" aria-hidden="true"></i>
+              المختصون</a>
+            <a class="nav-link" href="admin-users.html"><i class="bi bi-people" aria-hidden="true"></i> المستخدمون</a>
+            <a class="nav-link" href="admin-sessions.html"><i class="bi bi-calendar-check" aria-hidden="true"></i>
+              الجلسات</a>
+            <a class="nav-link active" aria-current="page" href="admin-articles.html"><i class="bi bi-journal-text"
+                aria-hidden="true"></i> المقالات</a>
+            <a class="nav-link" href="admin-messages.html"><i class="bi bi-envelope" aria-hidden="true"></i> رسائل
+              التواصل<span class="badge rounded-pill bg-danger ms-auto">3<span class="visually-hidden">
+                  جديدة</span></span></a>
+            <a class="nav-link" href="admin-reports.html"><i class="bi bi-bar-chart-line" aria-hidden="true"></i>
+              التقارير</a>
+            <a class="nav-link" href="admin-settings.html"><i class="bi bi-gear" aria-hidden="true"></i> إعدادات
+              المنصة</a>
+          </nav>
+          <div class="mt-auto pt-4 border-top"><a class="nav-link dash-out" href="index.html"><i
+                class="bi bi-box-arrow-right" aria-hidden="true"></i> تسجيل خروج</a></div>
+        </div>
+      </aside>
+    </div>
+    <div class="dash-main">
+      <header class="dash-top">
+        <button class="btn btn-icon btn-light d-lg-none" type="button" data-bs-toggle="offcanvas"
+          data-bs-target="#dashNav" aria-controls="dashNav" aria-label="القائمة"><i class="bi bi-list"
+            aria-hidden="true"></i></button>
+        <form class="dash-search d-none d-md-block" role="search">
+          <div class="input-group"><span class="input-group-text bg-white border-end-0"><i
+                class="bi bi-search text-primary" aria-hidden="true"></i></span><input
+              class="form-control border-start-0" type="search" placeholder="ابحث عن مستخدم أو مختص أو مقال..."
+              aria-label="بحث"></div>
+        </form>
+        <div class="ms-auto d-flex align-items-center gap-2">
+          <a class="btn btn-icon btn-light position-relative" href="admin-messages.html" aria-label="الرسائل"><i
+              class="bi bi-envelope" aria-hidden="true"></i><span
+              class="position-absolute top-0 start-0 translate-middle badge rounded-pill bg-danger">3</span></a>
+          <div class="dropdown">
+            <button class="btn btn-icon btn-light position-relative" type="button" data-bs-toggle="dropdown"
+              aria-expanded="false" aria-label="الإشعارات"><i class="bi bi-bell" aria-hidden="true"></i><span
+                class="position-absolute top-0 start-0 translate-middle p-1 bg-danger rounded-circle"><span
+                  class="visually-hidden">إشعارات جديدة</span></span></button>
+            <div class="dropdown-menu dropdown-menu-end shadow border-0 p-2 dash-notif">
+              <h3 class="dropdown-header fw-bold">الإشعارات</h3>
+              <a class="dropdown-item d-flex gap-2 rounded-3 py-2" href="#"><span class="icon-tile icon-sm"><i
+                    class="bi bi-patch-check" aria-hidden="true"></i></span><span class="text-wrap"><span
+                    class="d-block small fw-semibold">طلب اعتماد جديد من د. يوسف عابد</span><small
+                    class="text-body-secondary">منذ 20 دقيقة</small></span></a><a
+                class="dropdown-item d-flex gap-2 rounded-3 py-2" href="#"><span class="icon-tile icon-sm"><i
+                    class="bi bi-flag" aria-hidden="true"></i></span><span class="text-wrap"><span
+                    class="d-block small fw-semibold">بلاغ جديد عن محادثة في مجموعة الدعم</span><small
+                    class="text-body-secondary">منذ ساعة</small></span></a><a
+                class="dropdown-item d-flex gap-2 rounded-3 py-2" href="#"><span class="icon-tile icon-sm"><i
+                    class="bi bi-envelope" aria-hidden="true"></i></span><span class="text-wrap"><span
+                    class="d-block small fw-semibold">رسالة تواصل جديدة: دعم فني</span><small
+                    class="text-body-secondary">منذ 3 ساعات</small></span></a>
+            </div>
+          </div>
+          <div class="dropdown">
+            <button class="btn d-flex align-items-center gap-2 p-1 pe-2 rounded-pill border-0" type="button"
+              data-bs-toggle="dropdown" aria-expanded="false"><span class="sm-avatar bg-dark text-white">ه</span><span
+                class="d-none d-sm-block text-start lh-sm"><b class="d-block small">هالة منصور</b><small
+                  class="text-body-secondary">مديرة المنصة</small></span><i class="bi bi-chevron-down small"
+                aria-hidden="true"></i></button>
+            <ul class="dropdown-menu dropdown-menu-end shadow border-0">
+              <li><a class="dropdown-item" href="admin-settings.html"><i class="bi bi-person" aria-hidden="true"></i>
+                  الملف الشخصي</a></li>
+              <li><a class="dropdown-item" href="admin-settings.html"><i class="bi bi-gear" aria-hidden="true"></i>
+                  الإعدادات</a></li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+              <li><a class="dropdown-item text-danger" href="index.html"><i class="bi bi-box-arrow-right"
+                    aria-hidden="true"></i> تسجيل خروج</a></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+      <main class="dash-content" id="main">
+
+        <header class="d-flex flex-wrap align-items-center justify-content-between gap-3 mb-4">
+          <div>
+            <h1 class="h3 fw-bold mb-1">المقالات</h1>
+            <p class="text-body-secondary mb-0">إدارة المحتوى التوعوي ومراجعة مقالات المختصين</p>
+          </div>
+          <div class="d-flex flex-wrap gap-2"><button class="btn btn-primary" type="button" data-bs-toggle="modal"
+              data-bs-target="#articleModal"><i class="bi bi-plus-lg" aria-hidden="true"></i> مقال جديد</button></div>
+        </header>
+        <div class="row g-3 mb-4">
+          <div class="col-6 col-xl-3">
+            <div class="card sm-card kpi h-100">
+              <div class="card-body d-flex align-items-center gap-3"><span class="icon-tile icon-primary"><i
+                    class="bi bi-journal-text" aria-hidden="true"></i></span>
+                <div><b class="d-block h4 fw-bold mb-0">9</b><span class="small text-body-secondary">مقالات
+                    منشورة</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-6 col-xl-3">
+            <div class="card sm-card kpi h-100">
+              <div class="card-body d-flex align-items-center gap-3"><span class="icon-tile icon-secondary"><i
+                    class="bi bi-pencil" aria-hidden="true"></i></span>
+                <div><b class="d-block h4 fw-bold mb-0">1</b><span class="small text-body-secondary">مسودات</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-6 col-xl-3">
+            <div class="card sm-card kpi h-100">
+              <div class="card-body d-flex align-items-center gap-3"><span class="icon-tile icon-warning"><i
+                    class="bi bi-hourglass-split" aria-hidden="true"></i></span>
+                <div><b class="d-block h4 fw-bold mb-0">1</b><span class="small text-body-secondary">بانتظار
+                    المراجعة</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-6 col-xl-3">
+            <div class="card sm-card kpi h-100">
+              <div class="card-body d-flex align-items-center gap-3"><span class="icon-tile icon-success"><i
+                    class="bi bi-eye" aria-hidden="true"></i></span>
+                <div><b class="d-block h4 fw-bold mb-0">14.7 ألف</b><span class="small text-body-secondary">قراءة هذا
+                    الشهر</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row g-4">
+          <div class="col-xl-8">
+            <section class="card sm-card">
+              <div class="card-body p-4">
+                <div class="row g-2 mb-3 align-items-center">
+                  <div class="col-lg-5">
+                    <div class="input-group"><span class="input-group-text bg-white"><i class="bi bi-search"
+                          aria-hidden="true"></i></span><input class="form-control" type="search"
+                        placeholder="ابحث في العناوين..." aria-label="ابحث في العناوين..." data-search="arts"></div>
+                  </div>
+                  <div class="col-lg-7">
+                    <div class="d-flex flex-wrap gap-2 mb-0 sm-chips" role="group" aria-label="حالة المقال"
+                      data-chips="arts"><button type="button" class="btn btn-chip active" data-value=""
+                        aria-pressed="true">الكل</button><button type="button" class="btn btn-chip" data-value="pub"
+                        aria-pressed="false">منشور</button><button type="button" class="btn btn-chip" data-value="draft"
+                        aria-pressed="false">مسودة</button><button type="button" class="btn btn-chip"
+                        data-value="review" aria-pressed="false">بانتظار المراجعة</button></div>
+                  </div>
+                </div>
+                <div class="table-responsive">
+                  <table class="table table-hover align-middle mb-0 sm-table">
+                    <thead>
+                      <tr>
+                        <th scope="col">المقال</th>
+                        <th scope="col">الكاتب</th>
+                        <th scope="col">التاريخ</th>
+                        <th scope="col">القراءات</th>
+                        <th scope="col">الحالة</th>
+                        <th scope="col">إجراءات</th>
+                      </tr>
+                    </thead>
+                    <tbody data-list="arts">
+                      <tr data-item data-name="نصائح لتحسين جودة النوم" data-text="النوم د. لينا خالد"
+                        data-status="pub">
+                        <td><span class="d-flex align-items-center gap-2"><img
+                              class="rounded-3 object-fit-cover flex-none" src="img/a-sleep.webp" alt="" width="48"
+                              height="48" loading="lazy"><span><b class="d-block small">نصائح لتحسين جودة
+                                النوم</b><small class="text-body-secondary">النوم</small></span></span></td>
+                        <td class="small text-nowrap">د. لينا خالد</td>
+                        <td class="small text-nowrap">12 أغسطس 2024</td>
+                        <td>2,840</td>
+                        <td><span class="badge rounded-pill text-bg-success-soft" data-status-badge>منشور</span></td>
+                        <td>
+                          <div class="d-flex gap-1"><button type="button" class="btn btn-icon btn-light btn-sm"
+                              aria-label="تعديل نصائح لتحسين جودة النوم" title="تعديل نصائح لتحسين جودة النوم"
+                              data-bs-toggle="modal" data-bs-target="#articleModal"><i class="bi bi-pencil"
+                                aria-hidden="true"></i></button><button type="button"
+                              class="btn btn-icon btn-light btn-sm" aria-label="حذف نصائح لتحسين جودة النوم"
+                              title="حذف نصائح لتحسين جودة النوم" data-confirm="حذف المقال"
+                              data-confirm-text="سيُحذف «نصائح لتحسين جودة النوم» نهائيًا ولا يمكن استرجاعه."
+                              data-confirm-ok="حذف" data-confirm-tone="danger"
+                              data-done-msg="تم حذف المقال (تجريبي)."><i class="bi bi-trash"
+                                aria-hidden="true"></i></button></div>
+                        </td>
+                      </tr>
+                      <tr data-item data-name="طرق فعالة للتعامل مع التوتر" data-text="القلق والتوتر د. سارة أحمد"
+                        data-status="pub">
+                        <td><span class="d-flex align-items-center gap-2"><img
+                              class="rounded-3 object-fit-cover flex-none" src="img/a-stress.webp" alt="" width="48"
+                              height="48" loading="lazy"><span><b class="d-block small">طرق فعالة للتعامل مع
+                                التوتر</b><small class="text-body-secondary">القلق والتوتر</small></span></span></td>
+                        <td class="small text-nowrap">د. سارة أحمد</td>
+                        <td class="small text-nowrap">5 أغسطس 2024</td>
+                        <td>2,315</td>
+                        <td><span class="badge rounded-pill text-bg-success-soft" data-status-badge>منشور</span></td>
+                        <td>
+                          <div class="d-flex gap-1"><button type="button" class="btn btn-icon btn-light btn-sm"
+                              aria-label="تعديل طرق فعالة للتعامل مع التوتر" title="تعديل طرق فعالة للتعامل مع التوتر"
+                              data-bs-toggle="modal" data-bs-target="#articleModal"><i class="bi bi-pencil"
+                                aria-hidden="true"></i></button><button type="button"
+                              class="btn btn-icon btn-light btn-sm" aria-label="حذف طرق فعالة للتعامل مع التوتر"
+                              title="حذف طرق فعالة للتعامل مع التوتر" data-confirm="حذف المقال"
+                              data-confirm-text="سيُحذف «طرق فعالة للتعامل مع التوتر» نهائيًا ولا يمكن استرجاعه."
+                              data-confirm-ok="حذف" data-confirm-tone="danger"
+                              data-done-msg="تم حذف المقال (تجريبي)."><i class="bi bi-trash"
+                                aria-hidden="true"></i></button></div>
+                        </td>
+                      </tr>
+                      <tr data-item data-name="أهمية العناية بالنفس" data-text="العناية بالنفس د. هبة عتفان"
+                        data-status="pub">
+                        <td><span class="d-flex align-items-center gap-2"><img
+                              class="rounded-3 object-fit-cover flex-none" src="img/a-care.webp" alt="" width="48"
+                              height="48" loading="lazy"><span><b class="d-block small">أهمية العناية بالنفس</b><small
+                                class="text-body-secondary">العناية بالنفس</small></span></span></td>
+                        <td class="small text-nowrap">د. هبة عتفان</td>
+                        <td class="small text-nowrap">28 يوليو 2024</td>
+                        <td>1,980</td>
+                        <td><span class="badge rounded-pill text-bg-success-soft" data-status-badge>منشور</span></td>
+                        <td>
+                          <div class="d-flex gap-1"><button type="button" class="btn btn-icon btn-light btn-sm"
+                              aria-label="تعديل أهمية العناية بالنفس" title="تعديل أهمية العناية بالنفس"
+                              data-bs-toggle="modal" data-bs-target="#articleModal"><i class="bi bi-pencil"
+                                aria-hidden="true"></i></button><button type="button"
+                              class="btn btn-icon btn-light btn-sm" aria-label="حذف أهمية العناية بالنفس"
+                              title="حذف أهمية العناية بالنفس" data-confirm="حذف المقال"
+                              data-confirm-text="سيُحذف «أهمية العناية بالنفس» نهائيًا ولا يمكن استرجاعه."
+                              data-confirm-ok="حذف" data-confirm-tone="danger"
+                              data-done-msg="تم حذف المقال (تجريبي)."><i class="bi bi-trash"
+                                aria-hidden="true"></i></button></div>
+                        </td>
+                      </tr>
+                      <tr data-item data-name="كيف تبني علاقات صحية؟" data-text="العلاقات د. ندى الحسن"
+                        data-status="pub">
+                        <td><span class="d-flex align-items-center gap-2"><img
+                              class="rounded-3 object-fit-cover flex-none" src="img/a-relations.webp" alt="" width="48"
+                              height="48" loading="lazy"><span><b class="d-block small">كيف تبني علاقات صحية؟</b><small
+                                class="text-body-secondary">العلاقات</small></span></span></td>
+                        <td class="small text-nowrap">د. ندى الحسن</td>
+                        <td class="small text-nowrap">20 يوليو 2024</td>
+                        <td>1,460</td>
+                        <td><span class="badge rounded-pill text-bg-success-soft" data-status-badge>منشور</span></td>
+                        <td>
+                          <div class="d-flex gap-1"><button type="button" class="btn btn-icon btn-light btn-sm"
+                              aria-label="تعديل كيف تبني علاقات صحية؟" title="تعديل كيف تبني علاقات صحية؟"
+                              data-bs-toggle="modal" data-bs-target="#articleModal"><i class="bi bi-pencil"
+                                aria-hidden="true"></i></button><button type="button"
+                              class="btn btn-icon btn-light btn-sm" aria-label="حذف كيف تبني علاقات صحية؟"
+                              title="حذف كيف تبني علاقات صحية؟" data-confirm="حذف المقال"
+                              data-confirm-text="سيُحذف «كيف تبني علاقات صحية؟» نهائيًا ولا يمكن استرجاعه."
+                              data-confirm-ok="حذف" data-confirm-tone="danger"
+                              data-done-msg="تم حذف المقال (تجريبي)."><i class="bi bi-trash"
+                                aria-hidden="true"></i></button></div>
+                        </td>
+                      </tr>
+                      <tr data-item data-name="متى تطلب المساعدة؟" data-text="الصحة النفسية العامة د. رناد أبو سالم"
+                        data-status="pub">
+                        <td><span class="d-flex align-items-center gap-2"><img
+                              class="rounded-3 object-fit-cover flex-none" src="img/a-help.webp" alt="" width="48"
+                              height="48" loading="lazy"><span><b class="d-block small">متى تطلب المساعدة؟</b><small
+                                class="text-body-secondary">الصحة النفسية العامة</small></span></span></td>
+                        <td class="small text-nowrap">د. رناد أبو سالم</td>
+                        <td class="small text-nowrap">15 يوليو 2024</td>
+                        <td>1,720</td>
+                        <td><span class="badge rounded-pill text-bg-success-soft" data-status-badge>منشور</span></td>
+                        <td>
+                          <div class="d-flex gap-1"><button type="button" class="btn btn-icon btn-light btn-sm"
+                              aria-label="تعديل متى تطلب المساعدة؟" title="تعديل متى تطلب المساعدة؟"
+                              data-bs-toggle="modal" data-bs-target="#articleModal"><i class="bi bi-pencil"
+                                aria-hidden="true"></i></button><button type="button"
+                              class="btn btn-icon btn-light btn-sm" aria-label="حذف متى تطلب المساعدة؟"
+                              title="حذف متى تطلب المساعدة؟" data-confirm="حذف المقال"
+                              data-confirm-text="سيُحذف «متى تطلب المساعدة؟» نهائيًا ولا يمكن استرجاعه."
+                              data-confirm-ok="حذف" data-confirm-tone="danger"
+                              data-done-msg="تم حذف المقال (تجريبي)."><i class="bi bi-trash"
+                                aria-hidden="true"></i></button></div>
+                        </td>
+                      </tr>
+                      <tr data-item data-name="طرق للمساعدة في تنظيم المشاعر" data-text="إدارة المشاعر د. أحمد ناصر"
+                        data-status="pub">
+                        <td><span class="d-flex align-items-center gap-2"><img
+                              class="rounded-3 object-fit-cover flex-none" src="img/a-feelings.webp" alt="" width="48"
+                              height="48" loading="lazy"><span><b class="d-block small">طرق للمساعدة في تنظيم
+                                المشاعر</b><small class="text-body-secondary">إدارة المشاعر</small></span></span></td>
+                        <td class="small text-nowrap">د. أحمد ناصر</td>
+                        <td class="small text-nowrap">10 يوليو 2024</td>
+                        <td>1,205</td>
+                        <td><span class="badge rounded-pill text-bg-success-soft" data-status-badge>منشور</span></td>
+                        <td>
+                          <div class="d-flex gap-1"><button type="button" class="btn btn-icon btn-light btn-sm"
+                              aria-label="تعديل طرق للمساعدة في تنظيم المشاعر"
+                              title="تعديل طرق للمساعدة في تنظيم المشاعر" data-bs-toggle="modal"
+                              data-bs-target="#articleModal"><i class="bi bi-pencil"
+                                aria-hidden="true"></i></button><button type="button"
+                              class="btn btn-icon btn-light btn-sm" aria-label="حذف طرق للمساعدة في تنظيم المشاعر"
+                              title="حذف طرق للمساعدة في تنظيم المشاعر" data-confirm="حذف المقال"
+                              data-confirm-text="سيُحذف «طرق للمساعدة في تنظيم المشاعر» نهائيًا ولا يمكن استرجاعه."
+                              data-confirm-ok="حذف" data-confirm-tone="danger"
+                              data-done-msg="تم حذف المقال (تجريبي)."><i class="bi bi-trash"
+                                aria-hidden="true"></i></button></div>
+                        </td>
+                      </tr>
+                      <tr data-item data-name="كيف تدعم صحتك النفسية كطالب؟" data-text="مراهقون وشباب د. محمد الكرد"
+                        data-status="pub">
+                        <td><span class="d-flex align-items-center gap-2"><img
+                              class="rounded-3 object-fit-cover flex-none" src="img/a-student.webp" alt="" width="48"
+                              height="48" loading="lazy"><span><b class="d-block small">كيف تدعم صحتك النفسية
+                                كطالب؟</b><small class="text-body-secondary">مراهقون وشباب</small></span></span></td>
+                        <td class="small text-nowrap">د. محمد الكرد</td>
+                        <td class="small text-nowrap">3 يوليو 2024</td>
+                        <td>980</td>
+                        <td><span class="badge rounded-pill text-bg-success-soft" data-status-badge>منشور</span></td>
+                        <td>
+                          <div class="d-flex gap-1"><button type="button" class="btn btn-icon btn-light btn-sm"
+                              aria-label="تعديل كيف تدعم صحتك النفسية كطالب؟" title="تعديل كيف تدعم صحتك النفسية كطالب؟"
+                              data-bs-toggle="modal" data-bs-target="#articleModal"><i class="bi bi-pencil"
+                                aria-hidden="true"></i></button><button type="button"
+                              class="btn btn-icon btn-light btn-sm" aria-label="حذف كيف تدعم صحتك النفسية كطالب؟"
+                              title="حذف كيف تدعم صحتك النفسية كطالب؟" data-confirm="حذف المقال"
+                              data-confirm-text="سيُحذف «كيف تدعم صحتك النفسية كطالب؟» نهائيًا ولا يمكن استرجاعه."
+                              data-confirm-ok="حذف" data-confirm-tone="danger"
+                              data-done-msg="تم حذف المقال (تجريبي)."><i class="bi bi-trash"
+                                aria-hidden="true"></i></button></div>
+                        </td>
+                      </tr>
+                      <tr data-item data-name="دور الكتابة في تحسين الصحة النفسية"
+                        data-text="نصائح من المختصين د. عمر المصري" data-status="pub">
+                        <td><span class="d-flex align-items-center gap-2"><img
+                              class="rounded-3 object-fit-cover flex-none" src="img/a-writing.webp" alt="" width="48"
+                              height="48" loading="lazy"><span><b class="d-block small">دور الكتابة في تحسين الصحة
+                                النفسية</b><small class="text-body-secondary">نصائح من المختصين</small></span></span>
+                        </td>
+                        <td class="small text-nowrap">د. عمر المصري</td>
+                        <td class="small text-nowrap">25 يونيو 2024</td>
+                        <td>860</td>
+                        <td><span class="badge rounded-pill text-bg-success-soft" data-status-badge>منشور</span></td>
+                        <td>
+                          <div class="d-flex gap-1"><button type="button" class="btn btn-icon btn-light btn-sm"
+                              aria-label="تعديل دور الكتابة في تحسين الصحة النفسية"
+                              title="تعديل دور الكتابة في تحسين الصحة النفسية" data-bs-toggle="modal"
+                              data-bs-target="#articleModal"><i class="bi bi-pencil"
+                                aria-hidden="true"></i></button><button type="button"
+                              class="btn btn-icon btn-light btn-sm" aria-label="حذف دور الكتابة في تحسين الصحة النفسية"
+                              title="حذف دور الكتابة في تحسين الصحة النفسية" data-confirm="حذف المقال"
+                              data-confirm-text="سيُحذف «دور الكتابة في تحسين الصحة النفسية» نهائيًا ولا يمكن استرجاعه."
+                              data-confirm-ok="حذف" data-confirm-tone="danger"
+                              data-done-msg="تم حذف المقال (تجريبي)."><i class="bi bi-trash"
+                                aria-hidden="true"></i></button></div>
+                        </td>
+                      </tr>
+                      <tr data-item data-name="كيفية التعامل مع الصدمات والضغوط النفسية"
+                        data-text="الدعم في الأزمات د. ريم شحادة" data-status="pub">
+                        <td><span class="d-flex align-items-center gap-2"><img
+                              class="rounded-3 object-fit-cover flex-none" src="img/a-trauma.webp" alt="" width="48"
+                              height="48" loading="lazy"><span><b class="d-block small">كيفية التعامل مع الصدمات والضغوط
+                                النفسية</b><small class="text-body-secondary">الدعم في الأزمات</small></span></span>
+                        </td>
+                        <td class="small text-nowrap">د. ريم شحادة</td>
+                        <td class="small text-nowrap">18 يونيو 2024</td>
+                        <td>1,340</td>
+                        <td><span class="badge rounded-pill text-bg-success-soft" data-status-badge>منشور</span></td>
+                        <td>
+                          <div class="d-flex gap-1"><button type="button" class="btn btn-icon btn-light btn-sm"
+                              aria-label="تعديل كيفية التعامل مع الصدمات والضغوط النفسية"
+                              title="تعديل كيفية التعامل مع الصدمات والضغوط النفسية" data-bs-toggle="modal"
+                              data-bs-target="#articleModal"><i class="bi bi-pencil"
+                                aria-hidden="true"></i></button><button type="button"
+                              class="btn btn-icon btn-light btn-sm"
+                              aria-label="حذف كيفية التعامل مع الصدمات والضغوط النفسية"
+                              title="حذف كيفية التعامل مع الصدمات والضغوط النفسية" data-confirm="حذف المقال"
+                              data-confirm-text="سيُحذف «كيفية التعامل مع الصدمات والضغوط النفسية» نهائيًا ولا يمكن استرجاعه."
+                              data-confirm-ok="حذف" data-confirm-tone="danger"
+                              data-done-msg="تم حذف المقال (تجريبي)."><i class="bi bi-trash"
+                                aria-hidden="true"></i></button></div>
+                        </td>
+                      </tr>
+                      <tr data-item data-name="كيف تتعامل مع نوبات الهلع؟" data-text="القلق والتوتر د. لينا خالد"
+                        data-status="draft">
+                        <td><span class="d-flex align-items-center gap-2"><img
+                              class="rounded-3 object-fit-cover flex-none" src="img/a-feelings.webp" alt="" width="48"
+                              height="48" loading="lazy"><span><b class="d-block small">كيف تتعامل مع نوبات
+                                الهلع؟</b><small class="text-body-secondary">القلق والتوتر</small></span></span></td>
+                        <td class="small text-nowrap">د. لينا خالد</td>
+                        <td class="small text-nowrap">—</td>
+                        <td>0</td>
+                        <td><span class="badge rounded-pill text-bg-secondary-soft" data-status-badge>مسودة</span></td>
+                        <td>
+                          <div class="d-flex gap-1"><button type="button" class="btn btn-icon btn-light btn-sm"
+                              aria-label="تعديل كيف تتعامل مع نوبات الهلع؟" title="تعديل كيف تتعامل مع نوبات الهلع؟"
+                              data-bs-toggle="modal" data-bs-target="#articleModal"><i class="bi bi-pencil"
+                                aria-hidden="true"></i></button><button type="button"
+                              class="btn btn-icon btn-light btn-sm" aria-label="حذف كيف تتعامل مع نوبات الهلع؟"
+                              title="حذف كيف تتعامل مع نوبات الهلع؟" data-confirm="حذف المقال"
+                              data-confirm-text="سيُحذف «كيف تتعامل مع نوبات الهلع؟» نهائيًا ولا يمكن استرجاعه."
+                              data-confirm-ok="حذف" data-confirm-tone="danger"
+                              data-done-msg="تم حذف المقال (تجريبي)."><i class="bi bi-trash"
+                                aria-hidden="true"></i></button></div>
+                        </td>
+                      </tr>
+                      <tr data-item data-name="النوم والقلق عند الأطفال" data-text="مراهقون وشباب د. محمد الكرد"
+                        data-status="review">
+                        <td><span class="d-flex align-items-center gap-2"><img
+                              class="rounded-3 object-fit-cover flex-none" src="img/a-sleep.webp" alt="" width="48"
+                              height="48" loading="lazy"><span><b class="d-block small">النوم والقلق عند
+                                الأطفال</b><small class="text-body-secondary">مراهقون وشباب</small></span></span></td>
+                        <td class="small text-nowrap">د. محمد الكرد</td>
+                        <td class="small text-nowrap">—</td>
+                        <td>0</td>
+                        <td><span class="badge rounded-pill text-bg-warning-soft" data-status-badge>بانتظار
+                            المراجعة</span></td>
+                        <td>
+                          <div class="d-flex gap-1"><button type="button" class="btn btn-icon btn-light btn-sm"
+                              aria-label="تعديل النوم والقلق عند الأطفال" title="تعديل النوم والقلق عند الأطفال"
+                              data-bs-toggle="modal" data-bs-target="#articleModal"><i class="bi bi-pencil"
+                                aria-hidden="true"></i></button><button type="button"
+                              class="btn btn-icon btn-light btn-sm" aria-label="نشر النوم والقلق عند الأطفال"
+                              title="نشر النوم والقلق عند الأطفال" data-confirm="نشر المقال"
+                              data-confirm-text="سيظهر «النوم والقلق عند الأطفال» في صفحة المقالات."
+                              data-confirm-ok="نشر" data-confirm-tone="success" data-set-status="pub"
+                              data-set-label="منشور" data-set-tone="success" data-done-msg="تم نشر المقال."><i
+                                class="bi bi-check-lg" aria-hidden="true"></i></button><button type="button"
+                              class="btn btn-icon btn-light btn-sm" aria-label="حذف النوم والقلق عند الأطفال"
+                              title="حذف النوم والقلق عند الأطفال" data-confirm="حذف المقال"
+                              data-confirm-text="سيُحذف «النوم والقلق عند الأطفال» نهائيًا ولا يمكن استرجاعه."
+                              data-confirm-ok="حذف" data-confirm-tone="danger"
+                              data-done-msg="تم حذف المقال (تجريبي)."><i class="bi bi-trash"
+                                aria-hidden="true"></i></button></div>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <p class="sm-empty d-none text-center text-body-secondary py-4 mb-0" data-empty="arts">لا توجد مقالات
+                  مطابقة.</p>
+              </div>
+            </section>
+          </div>
+          <div class="col-xl-4 d-grid gap-4 align-content-start">
+            <section class="card sm-card ">
+              <div class="card-body p-4">
+                <div class="d-flex align-items-center justify-content-between gap-2 mb-3">
+                  <h2 class="h5 fw-bold mb-0 d-flex align-items-center gap-2"><span class="icon-tile icon-sm"><i
+                        class="bi bi-lightbulb" aria-hidden="true"></i></span>اقتراحات الزوار</h2>
+                </div>
+                <ul class="list-group list-group-flush">
+                  <li class="list-group-item d-flex align-items-center gap-2 px-0"><span class="flex-grow-1"><b
+                        class="d-block small">التعامل مع الفقد والحزن</b><small class="text-body-secondary">منذ
+                        يومين</small></span><button type="button" class="btn btn-sm btn-outline-primary"
+                      data-bs-toggle="modal" data-bs-target="#articleModal">اكتب مقالًا</button></li>
+                  <li class="list-group-item d-flex align-items-center gap-2 px-0"><span class="flex-grow-1"><b
+                        class="d-block small">الصحة النفسية للأمهات</b><small class="text-body-secondary">18
+                        ديسمبر</small></span><button type="button" class="btn btn-sm btn-outline-primary"
+                      data-bs-toggle="modal" data-bs-target="#articleModal">اكتب مقالًا</button></li>
+                  <li class="list-group-item d-flex align-items-center gap-2 px-0"><span class="flex-grow-1"><b
+                        class="d-block small">تمارين التنفس للأطفال</b><small class="text-body-secondary">14
+                        ديسمبر</small></span><button type="button" class="btn btn-sm btn-outline-primary"
+                      data-bs-toggle="modal" data-bs-target="#articleModal">اكتب مقالًا</button></li>
+                </ul>
+                <p class="small text-body-secondary mt-2 mb-0">من نموذج «هل لديك موضوع تقترحه؟» في صفحة المقالات.</p>
+              </div>
+            </section>
+            <section class="card sm-card ">
+              <div class="card-body p-4">
+                <div class="d-flex align-items-center justify-content-between gap-2 mb-3">
+                  <h2 class="h5 fw-bold mb-0 d-flex align-items-center gap-2"><span class="icon-tile icon-sm"><i
+                        class="bi bi-bar-chart" aria-hidden="true"></i></span>الأقسام الأكثر قراءة</h2>
+                </div>
+                <div class="d-flex align-items-center gap-3 mb-3"><span class="small"
+                    style="min-width:7rem">النوم</span>
+                  <div class="progress flex-grow-1" role="progressbar" aria-label="النوم" aria-valuenow="100"
+                    aria-valuemin="0" aria-valuemax="100" style="height:.6rem">
+                    <div class="progress-bar bg-primary" style="width:100%"></div>
+                  </div><b class="small"></b>
+                </div>
+                <div class="d-flex align-items-center gap-3 mb-3"><span class="small" style="min-width:7rem">القلق
+                    والتوتر</span>
+                  <div class="progress flex-grow-1" role="progressbar" aria-label="القلق والتوتر" aria-valuenow="82"
+                    aria-valuemin="0" aria-valuemax="100" style="height:.6rem">
+                    <div class="progress-bar bg-primary" style="width:82%"></div>
+                  </div><b class="small"></b>
+                </div>
+                <div class="d-flex align-items-center gap-3 mb-3"><span class="small" style="min-width:7rem">العناية
+                    بالنفس</span>
+                  <div class="progress flex-grow-1" role="progressbar" aria-label="العناية بالنفس" aria-valuenow="70"
+                    aria-valuemin="0" aria-valuemax="100" style="height:.6rem">
+                    <div class="progress-bar bg-primary" style="width:70%"></div>
+                  </div><b class="small"></b>
+                </div>
+                <div class="d-flex align-items-center gap-3 mb-3"><span class="small" style="min-width:7rem">الصحة
+                    النفسية العامة</span>
+                  <div class="progress flex-grow-1" role="progressbar" aria-label="الصحة النفسية العامة"
+                    aria-valuenow="61" aria-valuemin="0" aria-valuemax="100" style="height:.6rem">
+                    <div class="progress-bar bg-primary" style="width:61%"></div>
+                  </div><b class="small"></b>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+        <p class="small text-body-secondary text-center mt-5 mb-0">نسخة تجريبية: كل الأسماء والأرقام أمثلة وهمية ولا
+          يُحفظ شيء.</p>
+      </main>
+    </div>
+  </div>
+  <div class="toast-container position-fixed bottom-0 start-0 p-3">
+    <div id="smToast" class="toast align-items-center text-bg-dark border-0" role="status" aria-live="polite"
+      aria-atomic="true">
+      <div class="d-flex">
+        <div class="toast-body"></div><button type="button" class="btn-close btn-close-white m-auto me-2"
+          data-bs-dismiss="toast" aria-label="إغلاق"></button>
+      </div>
+    </div>
+  </div>
+  <div class="modal fade" id="confirmModal" tabindex="-1" aria-labelledby="confirmTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <form class="modal-content rounded-4 border-0 confirm-form" novalidate>
+        <div class="modal-header border-0">
+          <h2 class="modal-title h5 fw-bold" id="confirmTitle" data-c="title"></h2><button type="button"
+            class="btn-close ms-0" data-bs-dismiss="modal" aria-label="إغلاق"></button>
+        </div>
+        <div class="modal-body pt-0">
+          <p data-c="text" class="mb-3"></p>
+          <div data-c="reason" hidden><label class="form-label fw-semibold" for="c-reason">السبب (يصل إلى صاحب
+              الحساب)</label><textarea class="form-control" id="c-reason" rows="3"
+              placeholder="مثال: رقم الترخيص غير مطابق لسجل النقابة"></textarea>
+            <div class="invalid-feedback">اكتب السبب.</div>
+          </div>
+        </div>
+        <div class="modal-footer border-0"><button type="button" class="btn btn-light"
+            data-bs-dismiss="modal">إلغاء</button><button type="submit" class="btn btn-primary"
+            data-c="ok">تأكيد</button></div>
+      </form>
+    </div>
+  </div>
+  <div class="modal fade" id="articleModal" tabindex="-1" aria-labelledby="articleModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <form class="modal-content rounded-4 border-0 needs-validation" novalidate data-done="تم حفظ المقال.">
+        <div class="modal-header border-0">
+          <h2 class="modal-title h5 fw-bold" id="articleModalTitle">مقال جديد</h2><button type="button"
+            class="btn-close ms-0" data-bs-dismiss="modal" aria-label="إغلاق"></button>
+        </div>
+        <div class="modal-body pt-0">
+          <div class="mb-3"><label class="form-label fw-semibold" for="ar-title">العنوان</label><input
+              class="form-control" id="ar-title" required minlength="5">
+            <div class="invalid-feedback">اكتب عنوانًا (5 أحرف على الأقل).</div>
+          </div>
+          <div class="row g-3 mb-3">
+            <div class="col-sm-6"><label class="form-label fw-semibold" for="ar-cat">القسم</label><select
+                class="form-select" id="ar-cat" required>
+                <option value="">اختر القسم</option>
+                <option>النوم</option>
+                <option>القلق والتوتر</option>
+                <option>العناية بالنفس</option>
+                <option>العلاقات</option>
+                <option>الصحة النفسية العامة</option>
+                <option>إدارة المشاعر</option>
+                <option>مراهقون وشباب</option>
+                <option>نصائح من المختصين</option>
+                <option>الدعم في الأزمات</option>
+              </select>
+              <div class="invalid-feedback">اختر القسم.</div>
+            </div>
+            <div class="col-sm-6"><label class="form-label fw-semibold" for="ar-author">الكاتب</label><select
+                class="form-select" id="ar-author">
+                <option>د. رناد أبو سالم</option>
+                <option>د. محمد الكرد</option>
+                <option>د. لينا خالد</option>
+                <option>د. أحمد ناصر</option>
+                <option>د. سارة أحمد</option>
+                <option>د. هبة عتفان</option>
+                <option>د. عمر المصري</option>
+                <option>د. ندى الحسن</option>
+                <option>د. ريم شحادة</option>
+              </select></div>
+          </div>
+          <div class="mb-3"><label class="form-label fw-semibold" for="ar-img">صورة الغلاف</label><input
+              class="form-control" type="file" id="ar-img" accept="image/*"></div>
+          <div class="mb-3"><label class="form-label fw-semibold" for="ar-sum">ملخص قصير</label><textarea
+              class="form-control" id="ar-sum" rows="2" required maxlength="200"></textarea>
+            <div class="invalid-feedback">اكتب ملخصًا قصيرًا.</div>
+          </div>
+          <div class="mb-3"><label class="form-label fw-semibold" for="ar-body">نص المقال</label><textarea
+              class="form-control" id="ar-body" rows="6"></textarea></div>
+          <fieldset>
+            <legend class="form-label fw-semibold fs-6">الحالة</legend>
+            <div class="d-flex flex-wrap gap-2"><input type="radio" class="btn-check" name="ar-st" id="ar-st1"
+                checked><label class="btn btn-chip" for="ar-st1">مسودة</label><input type="radio" class="btn-check"
+                name="ar-st" id="ar-st2"><label class="btn btn-chip" for="ar-st2">نشر الآن</label></div>
+          </fieldset>
+        </div>
+        <div class="modal-footer border-0"><button type="button" class="btn btn-light"
+            data-bs-dismiss="modal">إلغاء</button><button class="btn btn-primary" type="submit"><i
+              class="bi bi-check2-circle" aria-hidden="true"></i> حفظ المقال</button></div>
+      </form>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

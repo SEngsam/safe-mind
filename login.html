@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تسجيل الدخول | Safe Mind</title>
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="css/theme.css">
+</head>
+<body class="auth-body">
+<main class="auth-wrap">
+  <div class="container">
+    <div class="card auth-card mx-auto">
+      <div class="row g-0">
+        <aside class="col-lg-5 auth-side d-flex flex-column justify-content-between gap-4">
+          <a class="sm-logo " href="index.html" aria-label="Safe Mind، الصفحة الرئيسية"><img src="assets/logo.svg" alt="" width="40" height="40"><span>Safe Mind<small>SUPPORT • HEAL • THRIVE</small></span></a>
+          <div><h2 class="fw-bold mb-2">مرحبًا بعودتك 💜</h2><p class="mb-0">سجّل دخولك إلى حسابك وتابع رحلتك نحو توازن نفسي أفضل.</p></div>
+          <div class="auth-note note-warning"><span class="icon-tile"><i class="bi bi-cup-hot" aria-hidden="true"></i></span><div><b class="d-block">مساحة آمنة وهادئة</b><small>بيئة مريحة تدعم راحتك وتطورك</small></div></div>
+        </aside>
+        <div class="col-lg-7 auth-panel">
+          <h1 class="h3 fw-bold mb-4"><i class="bi bi-people text-primary" aria-hidden="true"></i> تسجيل الدخول</h1>
+          <form class="needs-validation" novalidate data-next="dashboard.html" data-next-spec="pro-dashboard.html">
+            <div class="btn-group w-100 sm-tabs mb-4" role="group" aria-label="نوع الحساب"><input type="radio" class="btn-check" name="role" id="role-user" value="user" autocomplete="off" checked><label class="btn" for="role-user"><i class="bi bi-person" aria-hidden="true"></i> مستخدم</label><input type="radio" class="btn-check" name="role" id="role-spec" value="spec" autocomplete="off"><label class="btn" for="role-spec"><i class="bi bi-person-badge" aria-hidden="true"></i> مختص نفسي</label></div>
+            <div class="mb-3">
+  <label class="form-label fw-semibold" for="l-email"><i class="bi bi-envelope text-primary" aria-hidden="true"></i> البريد الإلكتروني</label>
+  <input class="form-control form-control-lg" id="l-email" name="l-email" type="email" placeholder="أدخل بريدك الإلكتروني" autocomplete="email" dir="ltr" required >
+  <div class="invalid-feedback">اكتب بريدًا إلكترونيًا صحيحًا.</div>
+</div>
+            <div class="mb-3">
+  <label class="form-label fw-semibold" for="l-pass"><i class="bi bi-lock text-primary" aria-hidden="true"></i> كلمة المرور</label>
+  <div class="input-group input-group-lg has-validation">
+    <input class="form-control" id="l-pass" name="l-pass" type="password" dir="ltr" placeholder="أدخل كلمة المرور" autocomplete="current-password" required >
+    <button class="btn btn-light border" type="button" data-toggle-pass="l-pass" aria-label="إظهار كلمة المرور" aria-pressed="false"><i class="bi bi-eye" aria-hidden="true"></i></button>
+    <div class="invalid-feedback">اكتب كلمة المرور.</div>
+  </div>
+</div>
+            <div class="text-start mb-4"><a class="small" href="forgot-password.html">نسيت كلمة المرور؟</a></div>
+            <button class="btn btn-primary btn-lg w-100" type="submit">دخول <i class="bi bi-arrow-left" aria-hidden="true"></i></button>
+          </form>
+          <div class="sm-or my-4">أو</div>
+          <div class="row g-2"><div class="col-sm-6"><button type="button" class="btn btn-outline-secondary w-100" data-soon="الدخول عبر Google"><img src="assets/google.svg" alt="" width="18" height="18"> متابعة عبر Google</button></div><div class="col-sm-6"><button type="button" class="btn btn-outline-secondary w-100" data-soon="الدخول عبر Apple"><img src="assets/apple.svg" alt="" width="18" height="18"> متابعة عبر Apple</button></div></div>
+          <p class="text-center mt-4 mb-0">ليس لديك حساب؟ <a class="fw-bold" href="register.html">إنشاء حساب جديد</a></p>
+        </div>
+      </div>
+    </div>
+    <p class="text-center small text-body-secondary mt-3 mb-0">نسخة تجريبية: لا تُحفظ أي بيانات ولا تُرسل رسائل بريد فعلية. <a href="index.html">العودة إلى الموقع</a></p>
+  </div>
+</main>
+<div class="toast-container position-fixed bottom-0 start-0 p-3"><div id="smToast" class="toast align-items-center text-bg-dark border-0" role="status" aria-live="polite" aria-atomic="true"><div class="d-flex"><div class="toast-body"></div><button type="button" class="btn-close btn-close-white m-auto me-2" data-bs-dismiss="toast" aria-label="إغلاق"></button></div></div></div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

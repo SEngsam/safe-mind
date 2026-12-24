@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>إنشاء حساب مختص | Safe Mind</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/theme.css">
+</head>
+
+<body class="auth-body">
+  <main class="auth-wrap">
+    <div class="container">
+      <div class="card auth-card mx-auto">
+        <div class="row g-0">
+          <aside class="col-lg-5 auth-side d-flex flex-column justify-content-between gap-4">
+            <a class="sm-logo " href="index.html" aria-label="Safe Mind، الصفحة الرئيسية"><img src="assets/logo.svg"
+                alt="" width="40" height="40"><span>Safe Mind<small>SUPPORT • HEAL • THRIVE</small></span></a>
+            <div><span class="icon-tile icon-lg mb-3"><i class="bi bi-heart-pulse" aria-hidden="true"></i></span>
+              <h2 class="fw-bold mb-2">انضم كمختص نفسي</h2>
+              <p class="mb-0">ساهم في دعم مجتمعنا وتقديم الاستشارات النفسية للأفراد في بيئة آمنة ومهنية.</p>
+              <ol class="list-unstyled d-grid gap-2 mt-4 mb-0 auth-steps">
+                <li class="cur" aria-current="step"><span>1</span>بيانات الحساب</li>
+                <li class=""><span>2</span>مراجعة الطلب</li>
+                <li class=""><span>3</span>اعتماد الحساب</li>
+              </ol>
+            </div>
+            <div class="auth-note note-success"><span class="icon-tile"><i class="bi bi-patch-check"
+                  aria-hidden="true"></i></span>
+              <div><b class="d-block">اعتماد مهني موثق</b><small>نتحقق من تراخيص كافة الممارسين المرخصين</small></div>
+            </div>
+          </aside>
+          <div class="col-lg-7 auth-panel">
+            <h1 class="h3 fw-bold mb-4">إنشاء حساب مختص</h1>
+            <div class="btn-group w-100 sm-tabs mb-4" role="group" aria-label="نوع الحساب"><a class="btn"
+                href="signup.html"><i class="bi bi-person" aria-hidden="true"></i> مستخدم</a><a class="btn active"
+                aria-current="page" href="signup-specialist.html"><i class="bi bi-person-badge" aria-hidden="true"></i>
+                مختص نفسي</a></div>
+            <form class="needs-validation" novalidate data-next="spec-pending.html">
+              <div class="mb-3">
+                <label class="form-label fw-semibold" for="p-name"><i class="bi bi-person text-primary"
+                    aria-hidden="true"></i> الاسم الكامل</label>
+                <input class="form-control form-control-lg" id="p-name" name="p-name" type="text"
+                  placeholder="أدخل اسمك الكامل" autocomplete="name" required>
+                <div class="invalid-feedback">اكتب اسمك الكامل.</div>
+              </div>
+              <div class="mb-3">
+                <label class="form-label fw-semibold" for="p-spec"><i class="bi bi-mortarboard text-primary"
+                    aria-hidden="true"></i> التخصص</label>
+                <select class="form-select form-select-lg" id="p-spec" name="p-spec" required>
+                  <option value="">اختر التخصص (مثال: إرشاد نفسي، علاج سلوكي)</option>
+                  <option>إرشاد نفسي</option>
+                  <option>علاج سلوكي</option>
+                  <option>علم نفس إكلينيكي</option>
+                  <option>طب نفسي</option>
+                  <option>علاج أسري</option>
+                  <option>تخصص آخر</option>
+                </select>
+                <div class="invalid-feedback">اختر تخصصك.</div>
+              </div>
+              <div class="mb-3">
+                <label class="form-label fw-semibold" for="p-license"><i class="bi bi-file-earmark-text text-primary"
+                    aria-hidden="true"></i> رقم الترخيص / الاعتماد المهني</label>
+                <input class="form-control form-control-lg" id="p-license" name="p-license" type="text"
+                  placeholder="أدخل رقم الترخيص" autocomplete="off" required>
+                <div class="invalid-feedback">اكتب رقم الترخيص.</div>
+              </div>
+              <div class="mb-3">
+                <label class="form-label fw-semibold" for="p-email"><i class="bi bi-envelope text-primary"
+                    aria-hidden="true"></i> البريد الإلكتروني</label>
+                <input class="form-control form-control-lg" id="p-email" name="p-email" type="email"
+                  placeholder="أدخل بريدك الإلكتروني" autocomplete="email" dir="ltr" required>
+                <div class="invalid-feedback">اكتب بريدًا إلكترونيًا صحيحًا.</div>
+              </div>
+              <div class="mb-3">
+                <label class="form-label fw-semibold" for="p-pass"><i class="bi bi-lock text-primary"
+                    aria-hidden="true"></i> كلمة المرور</label>
+                <div class="input-group input-group-lg has-validation">
+                  <input class="form-control" id="p-pass" name="p-pass" type="password" dir="ltr"
+                    placeholder="أنشئ كلمة مرور قوية" autocomplete="new-password" required minlength="8" data-strong>
+                  <button class="btn btn-light border" type="button" data-toggle-pass="p-pass"
+                    aria-label="إظهار كلمة المرور" aria-pressed="false"><i class="bi bi-eye"
+                      aria-hidden="true"></i></button>
+                  <div class="invalid-feedback">8 أحرف على الأقل، وتحتوي حرفًا ورقمًا.</div>
+                </div>
+              </div>
+              <div class="mb-3"><label class="form-label fw-semibold" for="p-docs"><i
+                    class="bi bi-cloud-arrow-up text-primary" aria-hidden="true"></i> صورة الترخيص
+                  (اختياري)</label><input class="form-control" type="file" id="p-docs" accept=".pdf,image/*">
+                <div class="form-text">PDF أو صورة، حتى 5 ميغابايت.</div>
+              </div>
+              <div class="form-check mb-4">
+                <input class="form-check-input" type="checkbox" id="p-agree" required>
+                <label class="form-check-label" for="p-agree">أوافق على <a href="#"
+                    data-soon="صفحة سياسة الخصوصية">سياسة الخصوصية</a> و<a href="#" data-soon="صفحة شروط الاستخدام">شروط
+                    الاستخدام</a></label>
+                <div class="invalid-feedback">يجب الموافقة للمتابعة.</div>
+              </div>
+              <button class="btn btn-primary btn-lg w-100" type="submit"><i class="bi bi-person-plus"
+                  aria-hidden="true"></i> إنشاء الحساب</button>
+            </form>
+            <p class="text-center mt-4 mb-0">لديك حساب بالفعل؟ <a class="fw-bold" href="login.html">تسجيل الدخول</a></p>
+          </div>
+        </div>
+      </div>
+      <p class="text-center small text-body-secondary mt-3 mb-0">نسخة تجريبية: لا تُحفظ أي بيانات ولا تُرسل رسائل بريد
+        فعلية. <a href="index.html">العودة إلى الموقع</a></p>
+    </div>
+  </main>
+  <div class="toast-container position-fixed bottom-0 start-0 p-3">
+    <div id="smToast" class="toast align-items-center text-bg-dark border-0" role="status" aria-live="polite"
+      aria-atomic="true">
+      <div class="d-flex">
+        <div class="toast-body"></div><button type="button" class="btn-close btn-close-white m-auto me-2"
+          data-bs-dismiss="toast" aria-label="إغلاق"></button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

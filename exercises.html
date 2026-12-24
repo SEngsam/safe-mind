@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تمارين الدعم | Safe Mind</title>
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="css/theme.css">
+</head>
+<body class="dash-body">
+<div class="dash">
+  <div class="dash-side">
+    <aside class="offcanvas-lg offcanvas-start dash-sidebar" tabindex="-1" id="dashNav" aria-labelledby="dashNavLabel">
+      <div class="offcanvas-header"><a class="sm-logo " href="dashboard.html" aria-label="Safe Mind، الصفحة الرئيسية"><img src="assets/logo.svg" alt="" width="40" height="40"><span>Safe Mind<small>SUPPORT • HEAL • THRIVE</small></span></a><button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#dashNav" aria-label="إغلاق"></button></div>
+      <div class="offcanvas-body d-flex flex-column">
+        <div class="d-none d-lg-block px-2 pb-4"><a class="sm-logo " href="dashboard.html" aria-label="Safe Mind، الصفحة الرئيسية"><img src="assets/logo.svg" alt="" width="40" height="40"><span>Safe Mind<small>SUPPORT • HEAL • THRIVE</small></span></a></div>
+        
+        <h2 class="visually-hidden" id="dashNavLabel">لوحة المستخدم</h2>
+        <nav class="nav nav-pills flex-column gap-1 dash-nav" aria-label="لوحة المستخدم">
+          <a class="nav-link" href="dashboard.html"><i class="bi bi-house" aria-hidden="true"></i> لوحة التحكم</a>
+          <a class="nav-link" href="mood.html"><i class="bi bi-heart-pulse" aria-hidden="true"></i> تتبع حالتي النفسية</a>
+          <a class="nav-link" href="chats.html"><i class="bi bi-chat-dots" aria-hidden="true"></i> المحادثات</a>
+          <a class="nav-link active" aria-current="page" href="exercises.html"><i class="bi bi-lightbulb" aria-hidden="true"></i> تمارين الدعم</a>
+          <a class="nav-link" href="dash-doctors.html"><i class="bi bi-person-badge" aria-hidden="true"></i> المختصون</a>
+          <a class="nav-link" href="appointments.html"><i class="bi bi-calendar-check" aria-hidden="true"></i> مواعيدي</a>
+          <a class="nav-link" href="trusted.html"><i class="bi bi-person-lines-fill" aria-hidden="true"></i> جهة الاتصال الموثوقة</a>
+          <a class="nav-link text-danger" href="emergency.html"><i class="bi bi-bell" aria-hidden="true"></i> زر الطوارئ</a>
+          <a class="nav-link" href="settings.html"><i class="bi bi-gear" aria-hidden="true"></i> الإعدادات</a>
+        </nav>
+        <div class="mt-auto pt-4 border-top"><a class="nav-link dash-out" href="index.html"><i class="bi bi-box-arrow-right" aria-hidden="true"></i> تسجيل خروج</a></div>
+      </div>
+    </aside>
+  </div>
+  <div class="dash-main">
+    <header class="dash-top">
+      <button class="btn btn-icon btn-light d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#dashNav" aria-controls="dashNav" aria-label="القائمة"><i class="bi bi-list" aria-hidden="true"></i></button>
+      <form class="dash-search d-none d-md-block" role="search"><div class="input-group"><span class="input-group-text bg-white border-end-0"><i class="bi bi-search text-primary" aria-hidden="true"></i></span><input class="form-control border-start-0" type="search" placeholder="ابحث عن مختص أو تمرين..." aria-label="بحث"></div></form>
+      <div class="ms-auto d-flex align-items-center gap-2">
+        <a class="btn btn-icon btn-light position-relative" href="chats.html" aria-label="الرسائل"><i class="bi bi-envelope" aria-hidden="true"></i><span class="position-absolute top-0 start-0 translate-middle badge rounded-pill bg-danger">2</span></a>
+        <div class="dropdown">
+          <button class="btn btn-icon btn-light position-relative" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="الإشعارات"><i class="bi bi-bell" aria-hidden="true"></i><span class="position-absolute top-0 start-0 translate-middle p-1 bg-danger rounded-circle"><span class="visually-hidden">إشعارات جديدة</span></span></button>
+          <div class="dropdown-menu dropdown-menu-end shadow border-0 p-2 dash-notif">
+            <h3 class="dropdown-header fw-bold">الإشعارات</h3>
+            <a class="dropdown-item d-flex gap-2 rounded-3 py-2" href="#"><span class="icon-tile icon-sm"><i class="bi bi-calendar-check" aria-hidden="true"></i></span><span class="text-wrap"><span class="d-block small fw-semibold">تم تأكيد موعدك مع د. رناد أبو سالم</span><small class="text-body-secondary">منذ 10 دقائق</small></span></a><a class="dropdown-item d-flex gap-2 rounded-3 py-2" href="#"><span class="icon-tile icon-sm"><i class="bi bi-envelope" aria-hidden="true"></i></span><span class="text-wrap"><span class="d-block small fw-semibold">رسالة جديدة من د. رناد أبو سالم</span><small class="text-body-secondary">منذ 30 دقيقة</small></span></a><a class="dropdown-item d-flex gap-2 rounded-3 py-2" href="#"><span class="icon-tile icon-sm"><i class="bi bi-lightbulb" aria-hidden="true"></i></span><span class="text-wrap"><span class="d-block small fw-semibold">مقال جديد: طرق فعالة للتعامل مع التوتر</span><small class="text-body-secondary">منذ 5 ساعات</small></span></a>
+          </div>
+        </div>
+        <div class="dropdown">
+          <button class="btn d-flex align-items-center gap-2 p-1 pe-2 rounded-pill border-0" type="button" data-bs-toggle="dropdown" aria-expanded="false"><span class="sm-avatar">أ</span><span class="d-none d-sm-block text-start lh-sm"><b class="d-block small">أركان المصري</b><small class="text-body-secondary">مستخدم</small></span><i class="bi bi-chevron-down small" aria-hidden="true"></i></button>
+          <ul class="dropdown-menu dropdown-menu-end shadow border-0">
+            <li><a class="dropdown-item" href="settings.html"><i class="bi bi-person" aria-hidden="true"></i> الملف الشخصي</a></li>
+            <li><a class="dropdown-item" href="settings.html"><i class="bi bi-gear" aria-hidden="true"></i> الإعدادات</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item text-danger" href="index.html"><i class="bi bi-box-arrow-right" aria-hidden="true"></i> تسجيل خروج</a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+    <main class="dash-content" id="main">
+
+      <header class="d-flex flex-wrap align-items-center justify-content-between gap-3 mb-4"><div><h1 class="h3 fw-bold mb-1">تمارين الدعم</h1><p class="text-body-secondary mb-0">تمارين قصيرة تساعدك على الهدوء والتوازن</p></div></header>
+      <section class="dash-hero dash-hero-green mb-4 p-4 p-lg-5 d-flex flex-wrap align-items-center justify-content-between gap-3"><div><h2 class="h4 fw-bold">تمارين العلاج المعرفي السلوكي (CBT)</h2><p class="mb-0">خطوات عملية لتعزيز صحتك النفسية: خطوات بسيطة نحو عقل أكثر هدوءًا وتوازنًا.</p></div><button type="button" class="btn btn-light" data-bs-toggle="modal" data-bs-target="#breathe"><i class="bi bi-wind" aria-hidden="true"></i> تمرين تنفس سريع</button></section>
+      <div class="d-flex flex-wrap gap-2 mb-4 sm-chips" role="group" aria-label="تصنيف التمارين" data-chips="ex"><button type="button" class="btn btn-chip active" data-value="" aria-pressed="true">الكل</button><button type="button" class="btn btn-chip" data-value="القلق" aria-pressed="false">القلق</button><button type="button" class="btn btn-chip" data-value="الأفكار" aria-pressed="false">الأفكار</button><button type="button" class="btn btn-chip" data-value="المزاج" aria-pressed="false">المزاج</button></div>
+      <div class="row g-4 mb-4" data-list="ex" data-filter-mode="cat"><div class="col-md-6 col-xl-4" data-item data-cat="الأفكار" data-name="سجل الأفكار" data-text="اكتشف الأفكار السلبية التلقائية وافحص مدى صحتها"><article class="card sm-card h-100"><div class="card-body p-4 d-flex flex-column"><span class="icon-tile icon-primary mb-3"><i class="bi bi-lightbulb" aria-hidden="true"></i></span><h3 class="h5 fw-bold">سجل الأفكار</h3><p class="text-body-secondary small">اكتشف الأفكار السلبية التلقائية وافحص مدى صحتها</p><small class="text-body-secondary mb-3"><i class="bi bi-clock" aria-hidden="true"></i> 5 دقائق • مبتدئ</small><a class="btn btn-primary mt-auto" href="exercise.html">ابدأ التمرين</a></div></article></div><div class="col-md-6 col-xl-4" data-item data-cat="المزاج" data-name="التنشيط السلوكي" data-text="خطوات بسيطة لاستعادة النشاط وكسر دائرة الخمول والتسويف"><article class="card sm-card h-100"><div class="card-body p-4 d-flex flex-column"><span class="icon-tile icon-success mb-3"><i class="bi bi-lightning-charge" aria-hidden="true"></i></span><h3 class="h5 fw-bold">التنشيط السلوكي</h3><p class="text-body-secondary small">خطوات بسيطة لاستعادة النشاط وكسر دائرة الخمول والتسويف</p><small class="text-body-secondary mb-3"><i class="bi bi-clock" aria-hidden="true"></i> 10 دقائق • مبتدئ</small><button type="button" class="btn btn-outline-primary mt-auto" data-soon="تمرين «التنشيط السلوكي»">ابدأ التمرين</button></div></article></div><div class="col-md-6 col-xl-4" data-item data-cat="الأفكار" data-name="حل المشكلات" data-text="قسّم المشكلة الكبيرة إلى خطوات عملية قابلة للتنفيذ"><article class="card sm-card h-100"><div class="card-body p-4 d-flex flex-column"><span class="icon-tile icon-primary mb-3"><i class="bi bi-puzzle" aria-hidden="true"></i></span><h3 class="h5 fw-bold">حل المشكلات</h3><p class="text-body-secondary small">قسّم المشكلة الكبيرة إلى خطوات عملية قابلة للتنفيذ</p><small class="text-body-secondary mb-3"><i class="bi bi-clock" aria-hidden="true"></i> 12 دقيقة • متوسط</small><button type="button" class="btn btn-outline-primary mt-auto" data-soon="تمرين «حل المشكلات»">ابدأ التمرين</button></div></article></div><div class="col-md-6 col-xl-4" data-item data-cat="الأفكار" data-name="إعادة البناء المعرفي" data-text="تعلّم كيف تستبدل الأفكار المقلقة بنظرة أكثر توازنًا وواقعية"><article class="card sm-card h-100"><div class="card-body p-4 d-flex flex-column"><span class="icon-tile icon-success mb-3"><i class="bi bi-shuffle" aria-hidden="true"></i></span><h3 class="h5 fw-bold">إعادة البناء المعرفي</h3><p class="text-body-secondary small">تعلّم كيف تستبدل الأفكار المقلقة بنظرة أكثر توازنًا وواقعية</p><small class="text-body-secondary mb-3"><i class="bi bi-clock" aria-hidden="true"></i> 6 دقائق • مبتدئ</small><button type="button" class="btn btn-outline-primary mt-auto" data-soon="تمرين «إعادة البناء المعرفي»">ابدأ التمرين</button></div></article></div><div class="col-md-6 col-xl-4" data-item data-cat="القلق" data-name="التعرض التدريجي" data-text="واجه مخاوفك خطوة بخطوة في بيئة آمنة ومدروسة"><article class="card sm-card h-100"><div class="card-body p-4 d-flex flex-column"><span class="icon-tile icon-warning mb-3"><i class="bi bi-bar-chart-steps" aria-hidden="true"></i></span><h3 class="h5 fw-bold">التعرض التدريجي</h3><p class="text-body-secondary small">واجه مخاوفك خطوة بخطوة في بيئة آمنة ومدروسة</p><small class="text-body-secondary mb-3"><i class="bi bi-clock" aria-hidden="true"></i> 15 دقيقة • مبتدئ</small><button type="button" class="btn btn-outline-primary mt-auto" data-soon="تمرين «التعرض التدريجي»">ابدأ التمرين</button></div></article></div><div class="col-md-6 col-xl-4" data-item data-cat="القلق" data-name="سجل القلق" data-text="فرّغ أفكار القلق على الورق وحدد ما يمكنك التحكم به"><article class="card sm-card h-100"><div class="card-body p-4 d-flex flex-column"><span class="icon-tile icon-danger mb-3"><i class="bi bi-pencil-square" aria-hidden="true"></i></span><h3 class="h5 fw-bold">سجل القلق</h3><p class="text-body-secondary small">فرّغ أفكار القلق على الورق وحدد ما يمكنك التحكم به</p><small class="text-body-secondary mb-3"><i class="bi bi-clock" aria-hidden="true"></i> 8 دقائق • مبتدئ</small><button type="button" class="btn btn-outline-primary mt-auto" data-soon="تمرين «سجل القلق»">ابدأ التمرين</button></div></article></div></div>
+      <div class="row g-4"><div class="col-lg-6"><section class="card sm-card h-100"><div class="card-body p-4"><div class="d-flex align-items-center justify-content-between gap-2 mb-3"><h2 class="h5 fw-bold mb-0 d-flex align-items-center gap-2"><span class="icon-tile icon-sm"><i class="bi bi-graph-up" aria-hidden="true"></i></span>تقدمك في التمارين</h2></div><p>أكملت 5 من أصل 12 تمرينًا هذا الشهر</p><div class="d-flex align-items-center gap-3 mb-3"><span class="small" style="min-width:7rem">هذا الشهر</span><div class="progress flex-grow-1" role="progressbar" aria-label="هذا الشهر" aria-valuenow="42" aria-valuemin="0" aria-valuemax="100" style="height:.6rem"><div class="progress-bar bg-primary" style="width:42%"></div></div><b class="small">42%</b></div></div></section></div><div class="col-lg-6"><section class="card sm-card h-100"><div class="card-body p-4"><div class="d-flex align-items-center justify-content-between gap-2 mb-3"><h2 class="h5 fw-bold mb-0 d-flex align-items-center gap-2"><span class="icon-tile icon-sm"><i class="bi bi-lightbulb" aria-hidden="true"></i></span>نصيحة اليوم</h2></div><p class="mb-0">أنت أقوى مما تظن. خذ نفسًا عميقًا وابدأ من جديد.</p></div></section></div></div>
+      <p class="small text-body-secondary text-center mt-5 mb-0">نسخة تجريبية: كل الأسماء والأرقام أمثلة وهمية ولا يُحفظ شيء.</p>
+    </main>
+  </div>
+</div>
+<div class="toast-container position-fixed bottom-0 start-0 p-3"><div id="smToast" class="toast align-items-center text-bg-dark border-0" role="status" aria-live="polite" aria-atomic="true"><div class="d-flex"><div class="toast-body"></div><button type="button" class="btn-close btn-close-white m-auto me-2" data-bs-dismiss="toast" aria-label="إغلاق"></button></div></div></div>
+<div class="modal fade" id="breathe" tabindex="-1" aria-labelledby="breatheTitle" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content rounded-4 border-0 text-center p-4">
+  <button type="button" class="btn-close ms-auto" data-bs-dismiss="modal" aria-label="إغلاق"></button>
+  <h2 class="h4 fw-bold" id="breatheTitle">تمرين تنفس هادئ</h2><p class="text-body-secondary">تابع الدائرة: شهيق مع اتساعها، وزفير مع انكماشها.</p>
+  <div class="sm-breathe mx-auto my-4" aria-hidden="true"><span></span></div>
+  <p class="fw-semibold mb-0" data-breathe-text aria-live="polite">شهيق... 4 ثوانٍ</p>
+</div></div></div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
